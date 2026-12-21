@@ -9,6 +9,7 @@ source: "https://www.ocafezinho.com/2026-12-20/china-lidera-a-producao-de-robos-
 canonical_origin: "https://www.ocafezinho.com/2026-12-20/china-lidera-a-producao-de-robos-humanoides-com-inteligencia-artificial-propria/"
 origin_outlet: "O Cafezinho"
 wp_origin_id: 328952
+alt_en: "/en/posts/20261220-china-leads-humanoid-robot-shipments-in-race-for-domestic-ai-models"
 heroImage: "/hero/cz-328952-china-lidera-a-producao-de-robos-humanoide.jpg"
 hero_credit: "Robôs humanoides da AgiBot no palco central da Web Summit 2026, em Lisboa, em novembro de 2026. Foto de arquivo, imagem ilustrativa. Foto: Runawaymo/Wikimedia Commons (CC BY-SA 4.0)"
 ---

@@ -9,6 +9,7 @@ source: "https://www.ocafezinho.com/2026-12-20/trabalhadores-brasileiros-usam-ia
 canonical_origin: "https://www.ocafezinho.com/2026-12-20/trabalhadores-brasileiros-usam-ia-quase-o-dobro-dos-americanos/"
 origin_outlet: "O Cafezinho"
 wp_origin_id: 329315
+alt_en: "/en/posts/20261220-brazilian-workers-use-ai-nearly-twice-as-much-as-americans"
 heroImage: "/hero/cz-329315-trabalhadores-brasileiros-usam-ia-quase-o-.jpg"
 hero_credit: "Participantes usam computadores e uma impressora 3D na Campus Party, no Pavilhão do Anhembi, em São Paulo; foto de arquivo. Foto: Rovena Rosa/Agência Brasil/Wikimedia Commons (CC BY 3.0 br)."
 ---

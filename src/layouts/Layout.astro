@@ -9,15 +9,18 @@ interface Props {
 	image?: string;
 	noindex?: boolean;
 	canonicalOverride?: string;
+	ptAltOverride?: string | null;
+	enAltOverride?: string | null;
 }
 
-const { title, description, image, noindex = false, canonicalOverride } = Astro.props;
+const { title, description, image, noindex = false, canonicalOverride, ptAltOverride, enAltOverride } = Astro.props;
 
+const SITE_ORIGIN = 'https://www.aiatolah.com';
 const imageURL = image
-	? (image.startsWith('http') ? image : new URL(image, 'https://www.aiatolah.com').href)
+	? (image.startsWith('http') ? image : new URL(image, SITE_ORIGIN).href)
 	: undefined;
 
-const canonicalURL = canonicalOverride || new URL(Astro.url.pathname, Astro.site ?? 'https://www.aiatolah.com').href;
+const canonicalURL = canonicalOverride || new URL(Astro.url.pathname, Astro.site ?? SITE_ORIGIN).href;
 
 const pathname = Astro.url.pathname;
 const isPt = pathname.startsWith('/pt');
@@ -25,8 +28,20 @@ const isPt = pathname.startsWith('/pt');
 const aboutLink = isPt ? "/pt/about" : "/about";
 const privacyLink = isPt ? "/pt/privacy" : "/privacy";
 
-const ptAlt = isPt ? new URL(pathname, 'https://www.aiatolah.com').href : new URL(pathname === '/' ? '/pt' : `/pt${pathname}`, 'https://www.aiatolah.com').href;
-const enAlt = isPt ? new URL(pathname.replace(/^\/pt/, '') || '/', 'https://www.aiatolah.com').href : new URL(pathname, 'https://www.aiatolah.com').href;
+const defaultPtAlt = isPt
+	? new URL(pathname, SITE_ORIGIN).href
+	: new URL(pathname === '/' ? '/pt' : `/pt${pathname}`, SITE_ORIGIN).href;
+const defaultEnAlt = isPt
+	? new URL(pathname.replace(/^\/pt/, '') || '/', SITE_ORIGIN).href
+	: new URL(pathname, SITE_ORIGIN).href;
+
+const ptAlt = ptAltOverride === undefined
+	? defaultPtAlt
+	: (ptAltOverride ? new URL(ptAltOverride, SITE_ORIGIN).href : null);
+const enAlt = enAltOverride === undefined
+	? defaultEnAlt
+	: (enAltOverride ? new URL(enAltOverride, SITE_ORIGIN).href : null);
+const xDefaultAlt = enAlt || ptAlt;
 ---
 
 <!doctype html>
@@ -61,9 +76,9 @@ const enAlt = isPt ? new URL(pathname.replace(/^\/pt/, '') || '/', 'https://www.
 		<!-- SEO & Internacionalização (Googlebot e Programática) -->
 		<link rel="canonical" href={canonicalURL} />
 		{noindex && <meta name="robots" content="noindex,nofollow" />}
-		<link rel="alternate" hreflang="pt-br" href={ptAlt} />
-		<link rel="alternate" hreflang="en" href={enAlt} />
-		<link rel="alternate" hreflang="x-default" href={enAlt} />
+		{ptAlt && <link rel="alternate" hreflang="pt-br" href={ptAlt} />}
+		{enAlt && <link rel="alternate" hreflang="en" href={enAlt} />}
+		{xDefaultAlt && <link rel="alternate" hreflang="x-default" href={xDefaultAlt} />}
 
 		<!-- Open Graph / Social -->
 		<meta property="og:type" content="website" />

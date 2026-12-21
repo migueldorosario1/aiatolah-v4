@@ -9,6 +9,7 @@ source: "https://www.ocafezinho.com/2026-12-20/congresso-amplia-sessoes-para-vot
 canonical_origin: "https://www.ocafezinho.com/2026-12-20/congresso-amplia-sessoes-para-votar-regras-de-inteligencia-artificial/"
 origin_outlet: "O Cafezinho"
 wp_origin_id: 329233
+alt_en: "/en/posts/20261220-brazil-congress-extends-sessions-to-vote-on-ai-regulation"
 heroImage: "/hero/cz-329233-congresso-amplia-sessoes-para-votar-regras.jpg"
 hero_credit: "Plenário Ulysses da Câmara dos Deputados, painel de Niemeyer, bandeiras e poucas pessoas; arquivo de 2011. Foto: Leandro Neumann Ciuffo/Wikimedia Commons, 2011 (CC BY 2.0)."
 ---

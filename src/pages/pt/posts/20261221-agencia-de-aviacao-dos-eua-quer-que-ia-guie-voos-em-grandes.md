@@ -9,6 +9,7 @@ source: "https://www.ocafezinho.com/2026-12-21/agencia-de-aviacao-dos-eua-quer-q
 canonical_origin: "https://www.ocafezinho.com/2026-12-21/agencia-de-aviacao-dos-eua-quer-que-ia-guie-voos-em-grandes-altitudes/"
 origin_outlet: "O Cafezinho"
 wp_origin_id: 329324
+alt_en: "/en/posts/20261221-us-aviation-agency-wants-ai-to-guide-high-altitude-flights"
 heroImage: "/hero/cz-329324-agencia-de-aviacao-dos-eua-quer-que-ia-gui.jpg"
 hero_credit: "Robô no alto de uma escada guia um avião acima das nuvens enquanto um controlador segura a base. Foto: O Cafezinho (ilustração gerada por IA)."
 ---

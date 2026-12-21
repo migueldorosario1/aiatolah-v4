@@ -9,6 +9,7 @@ source: "https://www.ocafezinho.com/2026-12-21/nvidia-transforma-provedores-de-n
 canonical_origin: "https://www.ocafezinho.com/2026-12-21/nvidia-transforma-provedores-de-nuvem-em-fiscais-dos-seus-chips-de-ia/"
 origin_outlet: "O Cafezinho"
 wp_origin_id: 328557
+alt_en: "/en/posts/20261221-nvidia-turns-cloud-providers-into-enforcers-for-its-ai-chips"
 heroImage: "/hero/cz-328557-nvidia-transforma-provedores-de-nuvem-em-f.jpg"
 hero_credit: "Chip gráfico Nvidia G94, de 2008, montado numa placa de vídeo; foto de arquivo. Foto: htomari/Flickr (CC BY-SA 2.0)."
 ---

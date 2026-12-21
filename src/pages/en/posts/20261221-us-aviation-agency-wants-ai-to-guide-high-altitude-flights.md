@@ -9,6 +9,7 @@ source: "https://www.ocafezinho.com/2026-12-21/agencia-de-aviacao-dos-eua-quer-q
 canonical_origin: "https://www.ocafezinho.com/2026-12-21/agencia-de-aviacao-dos-eua-quer-que-ia-guie-voos-em-grandes-altitudes/"
 origin_outlet: "O Cafezinho"
 wp_origin_id: 329324
+alt_pt: "/pt/posts/20261221-agencia-de-aviacao-dos-eua-quer-que-ia-guie-voos-em-grandes"
 heroImage: "/hero/cz-329324-agencia-de-aviacao-dos-eua-quer-que-ia-gui.jpg"
 hero_credit: "Illustration of a robot guiding an aircraft above the clouds while a controller holds the ladder. Image: O Cafezinho (AI-generated illustration)."
 ---

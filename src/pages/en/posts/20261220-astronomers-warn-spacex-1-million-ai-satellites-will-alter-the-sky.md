@@ -9,6 +9,7 @@ source: "https://www.ocafezinho.com/2026-12-20/astronomos-alertam-que-1-milhao-d
 canonical_origin: "https://www.ocafezinho.com/2026-12-20/astronomos-alertam-que-1-milhao-de-satelites-da-spacex-mudara-o-ceu/"
 origin_outlet: "O Cafezinho"
 wp_origin_id: 329407
+alt_pt: "/pt/posts/20261220-astronomos-alertam-que-1-milhao-de-satelites-da-spacex-mudar"
 heroImage: "/hero/cz-329407-astronomos-alertam-que-1-milhao-de-satelit.jpg"
 hero_credit: "Artist illustration of a low-Earth orbit satellite constellation. Photo: NOIRLab/NSF/AURA/P. Marenfeld/Wikimedia Commons, 2020 (CC BY 4.0)."
 ---

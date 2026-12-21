@@ -9,6 +9,7 @@ source: "https://www.ocafezinho.com/2026-12-20/congresso-amplia-sessoes-para-vot
 canonical_origin: "https://www.ocafezinho.com/2026-12-20/congresso-amplia-sessoes-para-votar-regras-de-inteligencia-artificial/"
 origin_outlet: "O Cafezinho"
 wp_origin_id: 329233
+alt_pt: "/pt/posts/20261220-congresso-amplia-sessoes-para-votar-regras-de-inteligencia-a"
 heroImage: "/hero/cz-329233-congresso-amplia-sessoes-para-votar-regras.jpg"
 hero_credit: "Plenary hall of Brazil’s Chamber of Deputies; archival photo from 2011. Photo: Leandro Neumann Ciuffo/Wikimedia Commons, 2011 (CC BY 2.0)."
 ---

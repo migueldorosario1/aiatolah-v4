@@ -1,9 +1,10 @@
 ---
 import Layout from './Layout.astro';
 import BannerMoka from '../components/BannerMoka.astro';
+import espelhoState from '../data/espelho_state.json';
 
 const { frontmatter } = Astro.props;
-const { title, date, category, lang, source, heroImage, hero_legenda, hero_credit, canonical_origin, origin_outlet } = frontmatter;
+const { title, date, category, lang, source, heroImage, hero_legenda, hero_credit, canonical_origin, origin_outlet, alt_pt, alt_en } = frontmatter;
 
 const isPt = lang === 'pt-br';
 const backText = isPt ? '← Voltar para Notícias' : '← Back to News';
@@ -12,7 +13,11 @@ const publishedText = isPt ? 'Publicado em' : 'Published on';
 const sourceText = isPt ? 'Fonte original' : 'Original source';
 const originLabel = origin_outlet || (source && source.includes('ocafezinho.com') ? 'O Cafezinho' : '');
 const safeSource = source ? source.replace('https://controle.ocafezinho.com', 'https://www.ocafezinho.com') : '';
-const safeCanonical = canonical_origin ? canonical_origin.replace('https://controle.ocafezinho.com', 'https://www.ocafezinho.com') : undefined;
+const safeOriginUrl = canonical_origin ? canonical_origin.replace('https://controle.ocafezinho.com', 'https://www.ocafezinho.com') : undefined;
+// PT mirrored copy keeps cross-domain canonical to O Cafezinho (avoids PT duplicate content).
+// EN translated edition is self-canonical for international discovery, while preserving full credit & JSON-LD isBasedOn.
+const safeCanonical = isPt ? safeOriginUrl : undefined;
+const creditHasPrefix = hero_credit ? /^(Foto|Photo|Crédito|Credit)\s*:/i.test(hero_credit.trim()) : false;
 
 const formattedDate = new Date(date).toLocaleDateString(isPt ? 'pt-BR' : 'en-US', {
   year: 'numeric',
@@ -20,10 +25,48 @@ const formattedDate = new Date(date).toLocaleDateString(isPt ? 'pt-BR' : 'en-US'
   day: 'numeric'
 });
 
+// Load both language post catalogs to guarantee exact, zero-404 reciprocal hreflang pairs
+const ptModules = import.meta.glob('../pages/pt/posts/*.md', { eager: true });
+const enModules = import.meta.glob('../pages/en/posts/*.md', { eager: true });
+
+const ptSlugSet = new Set(Object.keys(ptModules).map(p => p.split('/').pop()!.replace('.md', '')));
+const enSlugSet = new Set(Object.keys(enModules).map(p => p.split('/').pop()!.replace('.md', '')));
+
+const cleanPathname = Astro.url.pathname.replace(/\/$/, '');
+const currentSlug = cleanPathname.split('/').pop() || '';
+
+const mirrorItems = Array.isArray((espelhoState as any)?.items) ? (espelhoState as any).items : [];
+const mirrorMatch = mirrorItems.find((item: any) =>
+  isPt ? item.pt_slug === currentSlug : item.en_slug === currentSlug
+);
+
+let resolvedPtPath: string | null = null;
+let resolvedEnPath: string | null = null;
+
+if (isPt) {
+  resolvedPtPath = `/pt/posts/${currentSlug}/`;
+  if (typeof alt_en === 'string' && alt_en.startsWith('/en/posts/')) {
+    const targetSlug = alt_en.replace(/^\/en\/posts\//, '').replace(/\/$/, '');
+    if (enSlugSet.has(targetSlug)) resolvedEnPath = `/en/posts/${targetSlug}/`;
+  } else if (mirrorMatch?.en_slug && enSlugSet.has(mirrorMatch.en_slug)) {
+    resolvedEnPath = `/en/posts/${mirrorMatch.en_slug}/`;
+  } else if (enSlugSet.has(currentSlug)) {
+    resolvedEnPath = `/en/posts/${currentSlug}/`;
+  }
+} else {
+  resolvedEnPath = `/en/posts/${currentSlug}/`;
+  if (typeof alt_pt === 'string' && alt_pt.startsWith('/pt/posts/')) {
+    const targetSlug = alt_pt.replace(/^\/pt\/posts\//, '').replace(/\/$/, '');
+    if (ptSlugSet.has(targetSlug)) resolvedPtPath = `/pt/posts/${targetSlug}/`;
+  } else if (mirrorMatch?.pt_slug && ptSlugSet.has(mirrorMatch.pt_slug)) {
+    resolvedPtPath = `/pt/posts/${mirrorMatch.pt_slug}/`;
+  } else if (ptSlugSet.has(currentSlug)) {
+    resolvedPtPath = `/pt/posts/${currentSlug}/`;
+  }
+}
+
 // Dynamic Interlinking (Cesta Premium Part 1)
-const postModules = isPt 
-  ? import.meta.glob('../pages/pt/posts/*.md', { eager: true }) 
-  : import.meta.glob('../pages/en/posts/*.md', { eager: true });
+const postModules = isPt ? ptModules : enModules;
 
 const allPosts = Object.entries(postModules).map(([path, mod]: [string, any]) => {
   const fm = mod.frontmatter ?? {};
@@ -40,20 +83,32 @@ const relatedPosts = allPosts
   .filter(p => p.title !== title) // exclude current
   .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime()) // sort by date
   .slice(0, 2); // get top 2 latest posts
+
+const jsonLd: Record<string, any> = {
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": title,
+  "image": heroImage ? [heroImage.startsWith('http') ? heroImage : new URL(heroImage, 'https://www.aiatolah.com').href] : [],
+  "datePublished": new Date(date).toISOString(),
+  "inLanguage": lang ?? 'en',
+  "author": [{ "@type": "Organization", "name": "Aiatolah News", "url": "https://www.aiatolah.com" }],
+  "publisher": { "@type": "Organization", "name": "Aiatolah News", "logo": { "@type": "ImageObject", "url": "https://www.aiatolah.com/favicon.svg" } }
+};
+if (safeOriginUrl || safeSource) {
+  jsonLd["isBasedOn"] = safeOriginUrl || safeSource;
+}
 ---
 
-<Layout title={title} description={`${title} - Editorial analysis from a Global South perspective.`} image={heroImage} canonicalOverride={safeCanonical}>
+<Layout
+  title={title}
+  description={`${title} - Editorial analysis from a Global South perspective.`}
+  image={heroImage}
+  canonicalOverride={safeCanonical}
+  ptAltOverride={resolvedPtPath}
+  enAltOverride={resolvedEnPath}
+>
   <main class="post-container">
-    <script type="application/ld+json" set:html={JSON.stringify({
-      "@context": "https://schema.org",
-      "@type": "NewsArticle",
-      "headline": title,
-      "image": heroImage ? [heroImage.startsWith('http') ? heroImage : new URL(heroImage, 'https://www.aiatolah.com').href] : [],
-      "datePublished": new Date(date).toISOString(),
-      "inLanguage": lang ?? 'en',
-      "author": [{ "@type": "Organization", "name": "Aiatolah News", "url": "https://www.aiatolah.com" }],
-      "publisher": { "@type": "Organization", "name": "Aiatolah News", "logo": { "@type": "ImageObject", "url": "https://www.aiatolah.com/favicon.svg" } }
-    })} />
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
     <article class="post-article glass-panel animate-fade-in">
       <header class="post-header">
         <a href={backLink} class="back-link">{backText}</a>
@@ -88,7 +143,7 @@ const relatedPosts = allPosts
       {heroImage && (hero_legenda || hero_credit) && (
         <p class="post-hero-caption">
           {hero_legenda && <span class="post-hero-caption-text">{hero_legenda}</span>}
-          {hero_credit && <span class="post-hero-credit">{hero_legenda ? ' — ' : ''}{isPt ? 'Foto' : 'Photo'}: {hero_credit}</span>}
+          {hero_credit && <span class="post-hero-credit">{hero_legenda ? ' — ' : ''}{creditHasPrefix ? hero_credit : `${isPt ? 'Foto' : 'Photo'}: ${hero_credit}`}</span>}
         </p>
       )}
       

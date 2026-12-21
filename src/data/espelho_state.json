@@ -6,8 +6,12 @@
     5008,
     5078
   ],
-  "last_sync_at": "2026-12-21T08:22:00-03:00",
+  "last_sync_at": "2026-12-21T18:15:00-03:00",
   "mirrored_wp_ids": [
+    329299,
+    329840,
+    328535,
+    329871,
     329324,
     328557,
     329315,
@@ -19,6 +23,38 @@
     328522
   ],
   "items": [
+    {
+      "wp_id": 329299,
+      "date": "2026-12-20",
+      "origin_url": "https://www.ocafezinho.com/2026-12-20/dawkins-ve-inteligencia-artificial-como-nova-forma-de-vida-e-questiona-a-conscie/",
+      "pt_slug": "20261220-dawkins-ve-ia-como-nova-forma-de-vida-e-questiona-consciencia",
+      "en_slug": "20261220-dawkins-sees-ai-as-new-form-of-life-and-questions-consciousness",
+      "heroImage": "/hero/cz-329299-dawkins-ve-inteligencia-artificial-como-no.jpg"
+    },
+    {
+      "wp_id": 329840,
+      "date": "2026-12-21",
+      "origin_url": "https://www.ocafezinho.com/2026-12-21/boris-cherny-diz-que-claude-ja-escreve-100-do-codigo-do-claude-code/",
+      "pt_slug": "20261221-boris-cherny-diz-que-claude-ja-escreve-100-codigo-claude-code",
+      "en_slug": "20261221-boris-cherny-says-claude-already-writes-100-percent-of-claude-code",
+      "heroImage": "/hero/cz-329840-boris-cherny-diz-que-claude-ja-escreve-100.jpg"
+    },
+    {
+      "wp_id": 328535,
+      "date": "2026-12-21",
+      "origin_url": "https://www.ocafezinho.com/2026-12-21/ia-revela-quais-prematuros-correm-mais-risco-de-sepse-pelo-cateter/",
+      "pt_slug": "20261221-ia-revela-quais-prematuros-correm-mais-risco-de-sepse-cateter",
+      "en_slug": "20261221-ai-reveals-which-premature-babies-face-highest-catheter-sepsis-risk",
+      "heroImage": "/hero/cz-328535-ia-revela-quais-prematuros-correm-mais-ris.jpg"
+    },
+    {
+      "wp_id": 329871,
+      "date": "2026-12-21",
+      "origin_url": "https://www.ocafezinho.com/2026-12-21/ia-chinesa-redesenha-modelos-para-chips-domesticos-sob-o-bloqueio-americano/",
+      "pt_slug": "20261221-ia-chinesa-redesenha-modelos-para-chips-domesticos-sob-bloqueio",
+      "en_slug": "20261221-chinese-ai-redesigns-models-for-domestic-chips-under-us-blockade",
+      "heroImage": "/hero/cz-329871-ia-chinesa-redesenha-modelos-para-chips-do.jpg"
+    },
     {
       "wp_id": 329324,
       "date": "2026-12-21",
