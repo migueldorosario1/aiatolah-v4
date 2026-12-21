@@ -1,0 +1,99 @@
+---
+// CafezinhoGroupBar.astro — Barra Superior Canônica Cafezinho Media Group v2.1
+// Desktop: 1 linha com todos os 8 portais (Aiatolá News destacado como is-current)
+// Mobile (<=767px): 1 linha compacta com dropdown limpo ao clicar
+---
+
+<div class="cmg-bar-wrap" role="region" aria-label="Cafezinho Media Group">
+  <div class="cmg-bar-inner">
+    <div class="cmg-bar-brands">
+      <a class="cmg-bar-lead" href="https://cafezinhomediagroup.vercel.app/" target="_blank" rel="noopener">
+        <svg class="cmg-bar-cup" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M17 8h1a4 4 0 1 1 0 8h-1"/>
+          <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+          <line x1="6" y1="2" x2="6" y2="4"/>
+          <line x1="10" y1="2" x2="10" y2="4"/>
+          <line x1="14" y1="2" x2="14" y2="4"/>
+        </svg>
+        <span>Cafezinho Media Group</span>
+      </a>
+      <span class="cmg-bar-sep" aria-hidden="true">|</span>
+      <a class="cmg-bar-item" href="https://www.ocafezinho.com/" target="_blank" rel="noopener">O Cafezinho</a>
+      <a class="cmg-bar-item" href="https://www.riocarta.com/" target="_blank" rel="noopener">Rio Carta</a>
+      <a class="cmg-bar-item" href="https://globalsouth.news/" target="_blank" rel="noopener">Global South News</a>
+      <a class="cmg-bar-item" href="https://www.mundotrilhos.com/" target="_blank" rel="noopener">Mundo Trilhos</a>
+      <a class="cmg-bar-item is-current" href="https://aiatolah.com/">Aiatolá News</a>
+      <a class="cmg-bar-item" href="https://mapario.com.br/" target="_blank" rel="noopener">Mapa Rio</a>
+      <a class="cmg-bar-item" href="https://www.discoverbrazil.news/" target="_blank" rel="noopener">Discover Brazil</a>
+      <a class="cmg-bar-item" href="https://www.mokareader.com/" target="_blank" rel="noopener">Moka Reader</a>
+    </div>
+
+    <details class="cmg-bar-mob">
+      <summary>
+        <svg class="cmg-bar-cup" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M17 8h1a4 4 0 1 1 0 8h-1"/>
+          <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+          <line x1="6" y1="2" x2="6" y2="4"/>
+          <line x1="10" y1="2" x2="10" y2="4"/>
+          <line x1="14" y1="2" x2="14" y2="4"/>
+        </svg>
+        <span>Cafezinho Media Group</span>
+        <span class="cmg-bar-caret" aria-hidden="true">&#9662;</span>
+      </summary>
+      <div class="cmg-bar-panel" role="menu">
+        <a class="cmg-bar-hub" href="https://cafezinhomediagroup.vercel.app/" target="_blank" rel="noopener"><span>Portal Cafezinho Media Group</span><span>&#8599;</span></a>
+        <a href="https://www.ocafezinho.com/" target="_blank" rel="noopener"><span>O Cafezinho</span><span>&#8599;</span></a>
+        <a href="https://www.riocarta.com/" target="_blank" rel="noopener"><span>Rio Carta</span><span>&#8599;</span></a>
+        <a href="https://globalsouth.news/" target="_blank" rel="noopener"><span>Global South News</span><span>&#8599;</span></a>
+        <a href="https://www.mundotrilhos.com/" target="_blank" rel="noopener"><span>Mundo Trilhos</span><span>&#8599;</span></a>
+        <a class="is-current" href="https://aiatolah.com/"><span>Aiatolá News</span><span>&#9679;</span></a>
+        <a href="https://mapario.com.br/" target="_blank" rel="noopener"><span>Mapa Rio</span><span>&#8599;</span></a>
+        <a href="https://www.discoverbrazil.news/" target="_blank" rel="noopener"><span>Discover Brazil</span><span>&#8599;</span></a>
+        <a href="https://www.mokareader.com/" target="_blank" rel="noopener"><span>Moka Reader</span><span>&#8599;</span></a>
+      </div>
+    </details>
+  </div>
+</div>
+
+<script is:inline>
+(function(){
+  document.addEventListener("click", function(e){
+    var d = document.querySelector(".cmg-bar-mob[open]");
+    if (d && !d.contains(e.target)) d.removeAttribute("open");
+  });
+  document.addEventListener("keydown", function(e){
+    if (e.key === "Escape") {
+      var d = document.querySelector(".cmg-bar-mob[open]");
+      if (d) d.removeAttribute("open");
+    }
+  });
+})();
+</script>
+
+<style is:global>
+.cmg-bar-wrap{background:#1B1311;color:#F4EFEA;border-bottom:2px solid #C81E2B;padding:6px 16px;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:12px;line-height:1.3;position:relative;z-index:10050;box-sizing:border-box}
+.cmg-bar-wrap *{box-sizing:border-box}
+.cmg-bar-inner{max-width:1400px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.cmg-bar-brands{display:flex;align-items:center;gap:8px;flex-wrap:wrap;min-width:0}
+.cmg-bar-lead{display:inline-flex;align-items:center;gap:6px;color:#FFF!important;font-weight:800;letter-spacing:.02em;text-decoration:none!important;padding:3px 9px 3px 7px;border-radius:4px;background:#C81E2B;white-space:nowrap}
+.cmg-bar-lead:hover{background:#A51621;color:#FFF!important}
+.cmg-bar-cup{flex-shrink:0;color:#FFE8D6;display:block}
+.cmg-bar-sep{color:rgba(255,255,255,.28)}
+.cmg-bar-item{color:rgba(244,239,234,.88)!important;text-decoration:none!important;font-weight:700;padding:2px 7px;border-radius:4px;transition:all .15s;white-space:nowrap}
+.cmg-bar-item:hover{color:#FFF!important;background:rgba(255,255,255,.12)}
+.cmg-bar-item.is-current{color:#FFF!important;background:#8F141E;border:1px solid #F2B84B}
+.cmg-bar-mob{display:none;position:relative}
+.cmg-bar-mob>summary{list-style:none;cursor:pointer;user-select:none;display:inline-flex;align-items:center;gap:6px;color:#FFF;font-weight:800;font-size:12px;letter-spacing:.02em;padding:4px 10px 4px 8px;border-radius:4px;background:#C81E2B;white-space:nowrap}
+.cmg-bar-mob>summary::-webkit-details-marker{display:none}
+.cmg-bar-caret{font-size:10px;opacity:.9;transition:transform .18s;margin-left:2px}
+.cmg-bar-mob[open] .cmg-bar-caret{transform:rotate(180deg)}
+.cmg-bar-panel{position:absolute;top:calc(100% + 8px);left:0;min-width:245px;max-width:calc(100vw - 32px);background:#1B1311;border:1px solid rgba(255,255,255,.18);border-top:2px solid #C81E2B;border-radius:8px;box-shadow:0 14px 32px rgba(0,0,0,.45);padding:6px;display:flex;flex-direction:column;gap:2px;z-index:10100}
+.cmg-bar-panel a{display:flex;align-items:center;justify-content:space-between;padding:9px 11px;border-radius:5px;font-size:13px;font-weight:700;color:#F4EFEA!important;text-decoration:none!important}
+.cmg-bar-panel a:hover,.cmg-bar-panel a:active{background:rgba(255,255,255,.1);color:#FFF!important}
+.cmg-bar-panel a.cmg-bar-hub{color:#FFD7B5!important;border-bottom:1px solid rgba(255,255,255,.12);border-radius:5px 5px 0 0;margin-bottom:3px;font-size:12.5px}
+.cmg-bar-panel a.is-current{background:#8F141E;border:1px solid #F2B84B;color:#FFF!important}
+@media (max-width:767px){
+  .cmg-bar-brands{display:none!important}
+  .cmg-bar-mob{display:block!important}
+}
+</style>

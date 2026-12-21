@@ -3,13 +3,16 @@ import Layout from './Layout.astro';
 import BannerMoka from '../components/BannerMoka.astro';
 
 const { frontmatter } = Astro.props;
-const { title, date, category, lang, source, heroImage, hero_legenda, hero_credit } = frontmatter;
+const { title, date, category, lang, source, heroImage, hero_legenda, hero_credit, canonical_origin, origin_outlet } = frontmatter;
 
 const isPt = lang === 'pt-br';
 const backText = isPt ? '← Voltar para Notícias' : '← Back to News';
 const backLink = isPt ? '/pt/news' : '/news';
 const publishedText = isPt ? 'Publicado em' : 'Published on';
 const sourceText = isPt ? 'Fonte original' : 'Original source';
+const originLabel = origin_outlet || (source && source.includes('ocafezinho.com') ? 'O Cafezinho' : '');
+const safeSource = source ? source.replace('https://controle.ocafezinho.com', 'https://www.ocafezinho.com') : '';
+const safeCanonical = canonical_origin ? canonical_origin.replace('https://controle.ocafezinho.com', 'https://www.ocafezinho.com') : undefined;
 
 const formattedDate = new Date(date).toLocaleDateString(isPt ? 'pt-BR' : 'en-US', {
   year: 'numeric',
@@ -39,7 +42,7 @@ const relatedPosts = allPosts
   .slice(0, 2); // get top 2 latest posts
 ---
 
-<Layout title={title} description={`${title} - Editorial analysis from a Global South perspective.`} image={heroImage}>
+<Layout title={title} description={`${title} - Editorial analysis from a Global South perspective.`} image={heroImage} canonicalOverride={safeCanonical}>
   <main class="post-container">
     <script type="application/ld+json" set:html={JSON.stringify({
       "@context": "https://schema.org",
@@ -62,12 +65,20 @@ const relatedPosts = allPosts
         
         <h1 class="post-title gradient-text">{title}</h1>
         
-        {source && (
-          <a href={source} target="_blank" rel="noopener noreferrer" class="source-link">
-            {sourceText} ↗
+        {safeSource && (
+          <a href={safeSource} target="_blank" rel="noopener noreferrer" class="source-link">
+            {originLabel ? (isPt ? `Publicado originalmente em ${originLabel}` : `Originally published on ${originLabel}`) : sourceText} ↗
           </a>
         )}
       </header>
+
+      {originLabel && safeSource && (
+        <div class="mirror-attribution">
+          {isPt
+            ? <>Este conteúdo integra a parceria editorial do <strong>Cafezinho Media Group</strong>. Leia a publicação original em <a href={safeSource} target="_blank" rel="noopener noreferrer">{originLabel} ↗</a>.</>
+            : <>Part of the <strong>Cafezinho Media Group</strong> cross-publication network. Read the original Portuguese report on <a href={safeSource} target="_blank" rel="noopener noreferrer">{originLabel} ↗</a>.</>}
+        </div>
+      )}
       
       {heroImage && (
         <div class="post-hero-wrapper">
@@ -163,6 +174,25 @@ const relatedPosts = allPosts
   .post-hero-caption-text {
     color: rgba(255, 255, 255, 0.85);
     font-weight: 600;
+  }
+
+  .mirror-attribution {
+    background: rgba(200, 30, 43, 0.12);
+    border: 1px solid rgba(200, 30, 43, 0.35);
+    border-left: 3px solid #C81E2B;
+    border-radius: 8px;
+    padding: 0.85rem 1.1rem;
+    font-size: 0.88rem;
+    color: rgba(255, 255, 255, 0.85);
+    line-height: 1.5;
+  }
+  .mirror-attribution a {
+    color: #00d4ff;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .mirror-attribution a:hover {
+    text-decoration: underline;
   }
 
   .post-article {

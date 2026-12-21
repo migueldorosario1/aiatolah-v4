@@ -2,8 +2,8 @@
 import Layout from '../layouts/Layout.astro';
 import ranking from '../data/ranking.json';
 
-const { models, updated_at, note } = ranking;
-let usd_brl = 5.80;
+const { models, subscriptions = [], updated_at, note } = ranking as any;
+let usd_brl = ranking.usd_brl ?? 6.05;
 
 try {
   const res = await fetch('https://economia.awesomeapi.com.br/last/USD-BRL');
@@ -17,15 +17,22 @@ try {
   console.error("Error fetching live exchange rate:", e);
 }
 
-const sorted = [...models].sort((a, b) => a.input_usd - b.input_usd);
+const sorted = [...models].sort((a: any, b: any) => {
+  if (a.input_usd === null && b.input_usd === null) return 0;
+  if (a.input_usd === null) return 1;
+  if (b.input_usd === null) return -1;
+  return a.input_usd - b.input_usd;
+});
 
-function getCostTier(usd: number) {
+function getCostTier(usd: number | null) {
+  if (usd === null || usd === undefined) return 'unverified';
   if (usd < 0.50) return 'economic';
   if (usd <= 2.00) return 'medium';
   return 'expensive';
 }
 
-function usdFmt(n: number) {
+function usdFmt(n: number | null) {
+  if (n === null || n === undefined) return 'Unverified pricing';
   return `$${n.toFixed(2)}`;
 }
 
@@ -143,21 +150,24 @@ const countryClass: Record<string, string> = {
                   </div>
                 </div>
                 <div class="model-tags">
-                  {m.tags.slice(0, 2).map(t => (
+                  {m.tags.slice(0, 2).map((t: string) => (
                     <span class="tag">{t}</span>
                   ))}
+                  {m.context_k && <span class="tag">{m.context_k >= 1000 ? `${m.context_k / 1000}M ctx` : `${m.context_k}K ctx`}</span>}
                 </div>
+                {m.tier_note_en && <div style="font-size:0.72rem;color:rgba(255,255,255,0.48);margin-top:0.25rem;line-height:1.35;">{m.tier_note_en}</div>}
               </td>
-              <td class="td-price" data-usd={m.input_usd} data-price-type="input">
+              <td class="td-price" data-usd={m.input_usd ?? ''} data-price-type="input">
                 <span class="price-usd">{usdFmt(m.input_usd)}</span>
               </td>
-              <td class="td-price" data-usd={m.output_usd} data-price-type="output">
+              <td class="td-price" data-usd={m.output_usd ?? ''} data-price-type="output">
                 <span class="price-usd">{usdFmt(m.output_usd)}</span>
               </td>
               <td class="td-cost">
                 {getCostTier(m.input_usd) === 'economic' && <span class="cost-badge cost-economic">🟢 Economic</span>}
                 {getCostTier(m.input_usd) === 'medium' && <span class="cost-badge cost-medium">🟡 Medium</span>}
                 {getCostTier(m.input_usd) === 'expensive' && <span class="cost-badge cost-expensive">🔴 Expensive</span>}
+                {getCostTier(m.input_usd) === 'unverified' && <span class="cost-badge">⚪ Unverified</span>}
               </td>
               <td class="td-qual">
                 <span class={`quality-badge ${qualityClass[m.quality]}`}>
@@ -172,6 +182,41 @@ const countryClass: Record<string, string> = {
         </tbody>
       </table>
     </section>
+
+    {subscriptions.length > 0 && (
+      <section class="table-wrap glass-panel animate-fade-in" style="margin-top: 1rem;">
+        <div style="padding: 1.25rem 1.5rem 0.5rem;">
+          <h2 style="font-family:'Outfit',sans-serif;font-size:1.25rem;font-weight:800;color:#fff;margin:0 0 0.25rem;">💳 Monthly Subscriptions &amp; Coding Plans</h2>
+          <p style="font-size:0.85rem;color:rgba(255,255,255,0.55);margin:0;">Direct consumer and developer subscriptions — plans without confirmed flat monthly rates display "Unverified pricing".</p>
+        </div>
+        <table class="rank-table">
+          <thead>
+            <tr>
+              <th>Plan</th>
+              <th>Provider</th>
+              <th>Monthly (USD)</th>
+              <th>Notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            {subscriptions.map((s: any) => (
+              <tr class={`rank-row ${countryClass[s.country] ?? ''}`}>
+                <td>
+                  <a href={s.link} target="_blank" rel="noopener noreferrer" class="model-name-link">
+                    <span class="model-name">{s.flag} {s.plan_name}</span>
+                  </a>
+                </td>
+                <td><span class="model-provider">{s.provider}</span></td>
+                <td>
+                  <span class="price-usd">{s.price_usd_month !== null ? `$${s.price_usd_month.toFixed(2)}/mo` : 'Unverified pricing'}</span>
+                </td>
+                <td style="font-size:0.82rem;color:rgba(255,255,255,0.68);">{s.notes_en}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </section>
+    )}
 
     <p class="disclaimer animate-fade-in">
       Prices are indicative and subject to change. Always verify with the provider.
@@ -261,7 +306,10 @@ const countryClass: Record<string, string> = {
         btn.classList.add('active');
 
         priceCells.forEach(cell => {
-          const usdVal = parseFloat(cell.getAttribute('data-usd') || '0');
+          const raw = cell.getAttribute('data-usd');
+          if (!raw) return;
+          const usdVal = parseFloat(raw);
+          if (isNaN(usdVal)) return;
           const usdLabel = cell.querySelector('.price-usd');
           if (usdLabel) usdLabel.textContent = formatUSD(usdVal, res);
         });

@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0.0",
+  "mode": "espelho_ia_cafezinho",
+  "source_api": "https://www.ocafezinho.com/wp-json/wp/v2/posts?categories=5008,5078&_embed=1",
+  "categories": [
+    5008,
+    5078
+  ],
+  "last_sync_at": "2026-12-21T08:22:00-03:00",
+  "mirrored_wp_ids": [
+    329324,
+    328557,
+    329315,
+    329407,
+    329233,
+    328952
+  ],
+  "skipped_no_image_wp_ids": [
+    328522
+  ],
+  "items": [
+    {
+      "wp_id": 329324,
+      "date": "2026-12-21",
+      "origin_url": "https://www.ocafezinho.com/2026-12-21/agencia-de-aviacao-dos-eua-quer-que-ia-guie-voos-em-grandes-altitudes/",
+      "pt_slug": "20261221-agencia-de-aviacao-dos-eua-quer-que-ia-guie-voos-em-grandes",
+      "en_slug": "20261221-us-aviation-agency-wants-ai-to-guide-high-altitude-flights",
+      "heroImage": "/hero/cz-329324-agencia-de-aviacao-dos-eua-quer-que-ia-gui.jpg"
+    },
+    {
+      "wp_id": 328557,
+      "date": "2026-12-21",
+      "origin_url": "https://www.ocafezinho.com/2026-12-21/nvidia-transforma-provedores-de-nuvem-em-fiscais-dos-seus-chips-de-ia/",
+      "pt_slug": "20261221-nvidia-transforma-provedores-de-nuvem-em-fiscais-dos-seus-ch",
+      "en_slug": "20261221-nvidia-turns-cloud-providers-into-enforcers-for-its-ai-chips",
+      "heroImage": "/hero/cz-328557-nvidia-transforma-provedores-de-nuvem-em-f.jpg"
+    },
+    {
+      "wp_id": 329315,
+      "date": "2026-12-20",
+      "origin_url": "https://www.ocafezinho.com/2026-12-20/trabalhadores-brasileiros-usam-ia-quase-o-dobro-dos-americanos/",
+      "pt_slug": "20261220-trabalhadores-brasileiros-usam-ia-quase-o-dobro-dos-american",
+      "en_slug": "20261220-brazilian-workers-use-ai-nearly-twice-as-much-as-americans",
+      "heroImage": "/hero/cz-329315-trabalhadores-brasileiros-usam-ia-quase-o-.jpg"
+    },
+    {
+      "wp_id": 329407,
+      "date": "2026-12-20",
+      "origin_url": "https://www.ocafezinho.com/2026-12-20/astronomos-alertam-que-1-milhao-de-satelites-da-spacex-mudara-o-ceu/",
+      "pt_slug": "20261220-astronomos-alertam-que-1-milhao-de-satelites-da-spacex-mudar",
+      "en_slug": "20261220-astronomers-warn-spacex-1-million-ai-satellites-will-alter-the-sky",
+      "heroImage": "/hero/cz-329407-astronomos-alertam-que-1-milhao-de-satelit.jpg"
+    },
+    {
+      "wp_id": 329233,
+      "date": "2026-12-20",
+      "origin_url": "https://www.ocafezinho.com/2026-12-20/congresso-amplia-sessoes-para-votar-regras-de-inteligencia-artificial/",
+      "pt_slug": "20261220-congresso-amplia-sessoes-para-votar-regras-de-inteligencia-a",
+      "en_slug": "20261220-brazil-congress-extends-sessions-to-vote-on-ai-regulation",
+      "heroImage": "/hero/cz-329233-congresso-amplia-sessoes-para-votar-regras.jpg"
+    },
+    {
+      "wp_id": 328952,
+      "date": "2026-12-20",
+      "origin_url": "https://www.ocafezinho.com/2026-12-20/china-lidera-a-producao-de-robos-humanoides-com-inteligencia-artificial-propria/",
+      "pt_slug": "20261220-china-lidera-a-producao-de-robos-humanoides-com-inteligencia",
+      "en_slug": "20261220-china-leads-humanoid-robot-shipments-in-race-for-domestic-ai-models",
+      "heroImage": "/hero/cz-328952-china-lidera-a-producao-de-robos-humanoide.jpg"
+    }
+  ]
+}

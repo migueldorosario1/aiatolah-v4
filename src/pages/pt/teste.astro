@@ -20,8 +20,8 @@ try {
 
 const { models } = ranking;
 
-const cnModels = models.filter(m => m.country === 'CN');
-const usModels = models.filter(m => m.country === 'US' || m.country === 'FR');
+const cnModels = models.filter(m => m.country === 'CN' && m.input_usd !== null && m.output_usd !== null);
+const usModels = models.filter(m => (m.country === 'US' || m.country === 'FR') && m.input_usd !== null && m.output_usd !== null);
 
 function brl(usd: number) {
   return (usd * usd_brl).toFixed(2).replace('.', ',');
