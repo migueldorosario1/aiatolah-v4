@@ -6,8 +6,10 @@
     5008,
     5078
   ],
-  "last_sync_at": "2026-12-21T18:15:00-03:00",
+  "last_sync_at": "2026-12-22T06:13:00-03:00",
   "mirrored_wp_ids": [
+    330601,
+    330516,
     329299,
     329840,
     328535,
@@ -23,6 +25,22 @@
     328522
   ],
   "items": [
+    {
+      "wp_id": 330601,
+      "date": "2026-12-22",
+      "origin_url": "https://www.ocafezinho.com/2026-12-22/congresso-deixa-ia-reeleicao-misoginia-e-maioridade-penal-para-2027/",
+      "pt_slug": "20261222-congresso-deixa-ia-reeleicao-misoginia-e-maioridade-penal-2027",
+      "en_slug": "20261222-brazil-congress-pushes-ai-regulation-and-key-bills-to-2027",
+      "heroImage": "/hero/cz-330601-congresso-deixa-ia-reeleicao-misoginia-e-m.jpg"
+    },
+    {
+      "wp_id": 330516,
+      "date": "2026-12-22",
+      "origin_url": "https://www.ocafezinho.com/2026-12-22/stephen-hsu-ve-tecnocapitalismo-e-fe-milenarista-por-tras-da-corrida-a-superinte/",
+      "pt_slug": "20261222-stephen-hsu-ve-tecnocapitalismo-e-fe-milenarista-superinteligencia",
+      "en_slug": "20261222-stephen-hsu-sees-technocapitalism-and-millenarian-faith-behind-agi-race",
+      "heroImage": "/hero/cz-330516-stephen-hsu-ve-tecnocapitalismo-e-fe-milen.jpg"
+    },
     {
       "wp_id": 329299,
       "date": "2026-12-20",
