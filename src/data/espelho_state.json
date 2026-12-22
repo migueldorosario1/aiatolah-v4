@@ -6,8 +6,14 @@
     5008,
     5078
   ],
-  "last_sync_at": "2026-12-22T06:13:00-03:00",
+  "last_sync_at": "2026-12-22T18:16:00-03:00",
   "mirrored_wp_ids": [
+    330024,
+    330696,
+    330825,
+    330401,
+    330367,
+    329572,
     330601,
     330516,
     329299,
@@ -25,6 +31,54 @@
     328522
   ],
   "items": [
+    {
+      "wp_id": 330024,
+      "date": "2026-12-22",
+      "origin_url": "https://www.ocafezinho.com/2026-12-22/startup-brasileira-de-ia-atrai-o-google-ao-levar-sua-expansao-aos-eua/",
+      "pt_slug": "20261222-startup-brasileira-ia-atrai-google-expansao-eua",
+      "en_slug": "20261222-brazilian-ai-startup-draws-google-backing-for-us-expansion",
+      "heroImage": "/hero/cz-330024-startup-brasileira-de-ia-atrai-o-google-ao.jpg"
+    },
+    {
+      "wp_id": 330696,
+      "date": "2026-12-22",
+      "origin_url": "https://www.ocafezinho.com/2026-12-22/marisa-monte-acusa-relator-do-marco-da-ia-de-ceder-ao-lobby-privado/",
+      "pt_slug": "20261222-marisa-monte-acusa-relator-marco-ia-ceder-lobby-privado",
+      "en_slug": "20261222-marisa-monte-accuses-brazil-ai-bill-rapporteur-of-yielding-to-lobby",
+      "heroImage": "/hero/cz-330696-marisa-monte-acusa-relator-do-marco-da-ia.jpg"
+    },
+    {
+      "wp_id": 330825,
+      "date": "2026-12-22",
+      "origin_url": "https://www.ocafezinho.com/2026-12-22/anthropic-levanta-cerca-contra-pesquisas-externas-no-claude/",
+      "pt_slug": "20261222-anthropic-levanta-cerca-contra-pesquisas-externas-claude",
+      "en_slug": "20261222-anthropic-erects-wall-against-external-pretraining-research-on-claude",
+      "heroImage": "/hero/cz-330825-anthropic-levanta-cerca-contra-pesquisas-e.jpg"
+    },
+    {
+      "wp_id": 330401,
+      "date": "2026-12-22",
+      "origin_url": "https://www.ocafezinho.com/2026-12-22/memoria-ate-4-vezes-mais-cara-vira-pedagio-da-inteligencia-artificial/",
+      "pt_slug": "20261222-memoria-4-vezes-mais-cara-vira-pedagio-inteligencia-artificial",
+      "en_slug": "20261222-fourfold-memory-price-surge-becomes-the-toll-of-artificial-intelligence",
+      "heroImage": "/hero/cz-330401-memoria-ate-4-vezes-mais-cara-vira-pedagio.jpg"
+    },
+    {
+      "wp_id": 330367,
+      "date": "2026-12-22",
+      "origin_url": "https://www.ocafezinho.com/2026-12-22/startup-brasileira-usa-ia-para-estimar-a-volta-do-cancer/",
+      "pt_slug": "20261222-startup-brasileira-usa-ia-estimar-volta-cancer",
+      "en_slug": "20261222-brazilian-startup-uses-ai-to-estimate-cancer-recurrence-risk",
+      "heroImage": "/hero/cz-330367-startup-brasileira-usa-ia-para-estimar-a-v.jpg"
+    },
+    {
+      "wp_id": 329572,
+      "date": "2026-12-22",
+      "origin_url": "https://www.ocafezinho.com/2026-12-22/setor-de-ia-troca-contratacoes-por-maquinas-com-faturamento-recorde/",
+      "pt_slug": "20261222-setor-ia-troca-contratacoes-por-maquinas-faturamento-recorde",
+      "en_slug": "20261222-ai-industry-trades-hiring-for-machines-amid-record-revenue",
+      "heroImage": "/hero/cz-329572-setor-de-ia-troca-contratacoes-por-maquina.jpg"
+    },
     {
       "wp_id": 330601,
       "date": "2026-12-22",
