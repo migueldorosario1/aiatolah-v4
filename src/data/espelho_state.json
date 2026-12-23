@@ -6,8 +6,15 @@
     5008,
     5078
   ],
-  "last_sync_at": "2026-12-23T06:14:00-03:00",
+  "last_sync_at": "2026-12-23T18:16:00-03:00",
   "mirrored_wp_ids": [
+    331185,
+    331452,
+    331550,
+    331392,
+    331696,
+    331214,
+    331286,
     330263,
     331416,
     330266,
@@ -34,6 +41,62 @@
     328522
   ],
   "items": [
+    {
+      "wp_id": 331185,
+      "date": "2026-12-23",
+      "origin_url": "https://www.ocafezinho.com/2026-12-23/operadora-chinesa-reparte-us-39-bi-em-chips-de-ia-entre-7-empresas/",
+      "pt_slug": "20261223-operadora-chinesa-reparte-39-bi-chips-ia-entre-7-empresas",
+      "en_slug": "20261223-china-mobile-splits-3-9-billion-ai-chip-order-across-seven-suppliers",
+      "heroImage": "/hero/cz-331185-operadora-chinesa-reparte-us-39-bi-em-chip.jpg"
+    },
+    {
+      "wp_id": 331452,
+      "date": "2026-12-23",
+      "origin_url": "https://www.ocafezinho.com/2026-12-23/grammarly-paga-ate-us-35-milhoes-por-usar-nomes-de-autores-em-ia/",
+      "pt_slug": "20261223-grammarly-paga-ate-35-milhoes-usar-nomes-autores-ia",
+      "en_slug": "20261223-grammarly-pays-up-to-3-5-million-over-unauthorized-author-names-in-ai",
+      "heroImage": "/hero/cz-331452-grammarly-paga-ate-us-35-milhoes-por-usar.jpg"
+    },
+    {
+      "wp_id": 331550,
+      "date": "2026-12-23",
+      "origin_url": "https://www.ocafezinho.com/2026-12-23/ufjf-usa-ia-para-antecipar-escassez-de-agua-e-vence-premio-na-cop31/",
+      "pt_slug": "20261223-ufjf-usa-ia-antecipar-escassez-agua-vence-premio-cop31",
+      "en_slug": "20261223-brazilian-university-ai-water-scarcity-system-wins-cop31-award",
+      "heroImage": "/hero/cz-331550-ufjf-usa-ia-para-antecipar-escassez-de-agu.jpg"
+    },
+    {
+      "wp_id": 331392,
+      "date": "2026-12-23",
+      "origin_url": "https://www.ocafezinho.com/2026-12-23/executivos-da-epic-dizem-que-ia-faria-um-rival-de-gta-vi-em-meses/",
+      "pt_slug": "20261223-executivos-epic-dizem-ia-faria-rival-gta-vi-em-meses",
+      "en_slug": "20261223-epic-executives-claim-ai-could-build-gta-vi-rival-in-months",
+      "heroImage": "/hero/cz-331392-executivos-da-epic-dizem-que-ia-faria-um-r.jpg"
+    },
+    {
+      "wp_id": 331696,
+      "date": "2026-12-23",
+      "origin_url": "https://www.ocafezinho.com/2026-12-23/china-usa-inteligencia-artificial-para-desenhar-os-proprios-chips/",
+      "pt_slug": "20261223-china-usa-inteligencia-artificial-desenhar-proprios-chips",
+      "en_slug": "20261223-china-uses-artificial-intelligence-to-design-its-own-chips",
+      "heroImage": "/hero/cz-331696-china-usa-inteligencia-artificial-para-des.jpg"
+    },
+    {
+      "wp_id": 331214,
+      "date": "2026-12-23",
+      "origin_url": "https://www.ocafezinho.com/2026-12-23/brasil-e-unico-pais-fora-da-asia-na-lista-americana-de-chips-de-ia/",
+      "pt_slug": "20261223-brasil-unico-pais-fora-asia-lista-americana-chips-ia",
+      "en_slug": "20261223-brazil-only-country-outside-asia-on-us-ai-chip-export-list",
+      "heroImage": "/hero/cz-331214-brasil-e-unico-pais-fora-da-asia-na-lista.jpg"
+    },
+    {
+      "wp_id": 331286,
+      "date": "2026-12-23",
+      "origin_url": "https://www.ocafezinho.com/2026-12-23/pedidos-de-capacitores-para-ia-superam-capacidade-da-maior-fabricante/",
+      "pt_slug": "20261223-pedidos-capacitores-ia-superam-capacidade-maior-fabricante",
+      "en_slug": "20261223-ai-capacitor-orders-outstrip-worlds-largest-manufacturer-capacity",
+      "heroImage": "/hero/cz-331286-pedidos-de-capacitores-para-ia-superam-cap.jpg"
+    },
     {
       "wp_id": 330263,
       "date": "2026-12-22",
