@@ -6,8 +6,11 @@
     5008,
     5078
   ],
-  "last_sync_at": "2026-12-22T18:16:00-03:00",
+  "last_sync_at": "2026-12-23T06:14:00-03:00",
   "mirrored_wp_ids": [
+    330263,
+    331416,
+    330266,
     330024,
     330696,
     330825,
@@ -31,6 +34,30 @@
     328522
   ],
   "items": [
+    {
+      "wp_id": 330263,
+      "date": "2026-12-22",
+      "origin_url": "https://www.ocafezinho.com/2026-12-22/diretor-da-aws-diz-que-nuvem-soberana-do-brasil-nao-ameaca-a-amazon/",
+      "pt_slug": "20261222-diretor-aws-diz-nuvem-soberana-brasil-nao-ameaca-amazon",
+      "en_slug": "20261222-aws-director-says-brazil-sovereign-cloud-does-not-threaten-amazon",
+      "heroImage": "/hero/cz-330263-diretor-da-aws-diz-que-nuvem-soberana-do-b.jpg"
+    },
+    {
+      "wp_id": 331416,
+      "date": "2026-12-22",
+      "origin_url": "https://www.ocafezinho.com/2026-12-22/china-denuncia-a-cortina-de-silicio-que-washington-quer-erguer-sobre-a-inteligencia-artificial/",
+      "pt_slug": "20261222-china-denuncia-cortina-de-silicio-washington-inteligencia-artificial",
+      "en_slug": "20261222-china-denounces-silicon-curtain-washington-seeks-to-erect-over-ai",
+      "heroImage": "/hero/cz-331416-china-denuncia-a-cortina-de-silicio-que-wa.jpg"
+    },
+    {
+      "wp_id": 330266,
+      "date": "2026-12-22",
+      "origin_url": "https://www.ocafezinho.com/2026-12-22/diretor-de-duna-3-dispensa-ia-em-novo-filme/",
+      "pt_slug": "20261222-diretor-duna-3-dispensa-ia-novo-filme",
+      "en_slug": "20261222-dune-part-three-director-rejects-ai-in-new-film",
+      "heroImage": "/hero/cz-330266-diretor-de-duna-3-dispensa-ia-em-novo-film.jpg"
+    },
     {
       "wp_id": 330024,
       "date": "2026-12-22",
