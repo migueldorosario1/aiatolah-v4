@@ -9,7 +9,7 @@ source: "https://www.ocafezinho.com/2026-12-22/startup-brasileira-usa-ia-para-es
 canonical_origin: "https://www.ocafezinho.com/2026-12-22/startup-brasileira-usa-ia-para-estimar-a-volta-do-cancer/"
 origin_outlet: "O Cafezinho"
 wp_origin_id: 330367
-alt_pt: "/pt/posts/20261222-startup-brasileira-usa-ia-para-estimar-volta-cancer"
+alt_pt: "/pt/posts/20261222-startup-brasileira-usa-ia-estimar-volta-cancer"
 heroImage: "/hero/cz-330367-startup-brasileira-usa-ia-para-estimar-a-v.jpg"
 hero_legenda: "Culture flask with tumor cells on an inverted laboratory microscope (archival photo, 2017)."
 hero_credit: "Mateus Figueiredo/Wikimedia Commons, 2017 (CC BY-SA 4.0)"
