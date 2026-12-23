@@ -67,17 +67,23 @@ const speedLabel: Record<string, string> = {
   'Medium': 'Médio',
   'Slow': 'Lento',
 };
+const tierLabelPt: Record<string, string> = {
+  'Consumer': 'Uso Pessoal',
+  'Coding & Dev': 'Código & Dev',
+  'Power / Heavy': 'Uso Intenso',
+  'Pay-as-you-go': 'Pré-pago',
+};
 ---
 
 <Layout
-  title="Rankings de LLMs — Preço & Qualidade | AIatolah"
-  description="Rankings independentes de LLMs por preço e qualidade. Compare DeepSeek, Qwen, Claude, GPT-4o, Gemini e mais em USD e BRL por milhão de tokens."
+  title="Rankings de LLMs — Preço, Fronteira & Assinaturas | AIatolah"
+  description="Rankings independentes de LLMs por preço e qualidade (Dez/2026). Compare GPT-6.3 Astra, Claude Opus 5.6, Gemini 4 Argon, DeepSeek V4 Pro, Grok 4.7, Qwen 4-Max, GLM-5.4, MiniMax M4, Kimi K3 e assinaturas mensais em USD e BRL."
 >
   <main class="container">
 
     <section class="rank-hero animate-fade-in">
-      <h1 class="rank-title">Rankings de LLMs</h1>
-      <p class="rank-sub">Preço por milhão de tokens — ordenado pelo mais barato</p>
+      <h1 class="rank-title">Rankings de LLMs &amp; Assinaturas</h1>
+      <p class="rank-sub">Modelos de fronteira e alta eficiência (29 APIs + 17 planos mensais) — atualizado em dezembro de 2026</p>
       <div class="rank-meta">
         <span class="meta-badge">Atualizado em {updated_at}</span>
         <span class="meta-badge">Dólar BRL: R$ <span id="header-rate">{usd_brl.toFixed(2).replace('.', ',')}</span></span>
@@ -140,6 +146,14 @@ const speedLabel: Record<string, string> = {
             <button class="seg-btn" data-resolution="1k">Por Mil</button>
           </div>
         </div>
+
+        <div class="control-unit">
+          <span class="control-label">Ordenação:</span>
+          <div class="segmented-control">
+            <button class="sort-btn active" data-sort="cheapest">Mais Baratos</button>
+            <button class="sort-btn" data-sort="frontier">Fronteira (S) Primeiro</button>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -156,9 +170,9 @@ const speedLabel: Record<string, string> = {
             <th class="th-speed">Velocidade</th>
           </tr>
         </thead>
-        <tbody>
+        <tbody id="models-tbody">
           {sorted.map((m, i) => (
-            <tr class={`rank-row ${countryClass[m.country] ?? ''}`} data-region={m.country} data-quality={m.quality} data-cost={getCostTier(m.input_usd)}>
+            <tr class={`rank-row model-row ${countryClass[m.country] ?? ''}`} data-region={m.country} data-quality={m.quality} data-cost={getCostTier(m.input_usd)} data-input={m.input_usd ?? 9999} data-featured={m.featured_frontier ? '1' : '0'}>
               <td class="td-rank">{i + 1}</td>
               <td class="td-model">
                 <div class="model-info">
@@ -212,30 +226,38 @@ const speedLabel: Record<string, string> = {
     {subscriptions.length > 0 && (
       <section class="table-wrap glass-panel animate-fade-in" style="margin-top: 1rem;">
         <div style="padding: 1.25rem 1.5rem 0.5rem;">
-          <h2 style="font-family:'Outfit',sans-serif;font-size:1.25rem;font-weight:800;color:#fff;margin:0 0 0.25rem;">💳 Assinaturas Mensais e Planos de Código</h2>
-          <p style="font-size:0.85rem;color:rgba(255,255,255,0.55);margin:0;">Comparativo de planos mensais em USD e BRL — planos sem tarifa fixa confirmada exibem "Sem cotação verificada".</p>
+          <h2 style="font-family:'Outfit',sans-serif;font-size:1.25rem;font-weight:800;color:#fff;margin:0 0 0.25rem;">💳 Assinaturas Mensais e Planos de Código (Dez/2026)</h2>
+          <p style="font-size:0.85rem;color:rgba(255,255,255,0.55);margin:0;">Comparativo de planos pessoais, Pro, Ultra e de código em USD e BRL — planos sem tarifa fixa confirmada exibem "Sem cotação verificada" (nunca R$ 0,00).</p>
         </div>
         <table class="rank-table">
           <thead>
             <tr>
               <th>Plano</th>
               <th>Provedor</th>
+              <th>Categoria</th>
               <th>Mensalidade (USD / BRL)</th>
               <th>Detalhes</th>
             </tr>
           </thead>
           <tbody>
             {subscriptions.map((s: any) => (
-              <tr class={`rank-row ${countryClass[s.country] ?? ''}`}>
+              <tr class={`rank-row sub-row ${countryClass[s.country] ?? ''}`} data-region={s.country}>
                 <td>
                   <a href={s.link} target="_blank" rel="noopener noreferrer" class="model-name-link">
                     <span class="model-name">{s.flag} {s.plan_name}</span>
                   </a>
                 </td>
                 <td><span class="model-provider">{s.provider}</span></td>
-                <td>
-                  <span class="price-usd">{s.price_usd_month !== null ? `$${s.price_usd_month.toFixed(2)}/mês` : 'Sem cotação verificada'}</span>
-                  {s.price_usd_month !== null && <span class="price-brl">R$ {brl(s.price_usd_month)}/mês</span>}
+                <td><span class="tag">{tierLabelPt[s.tier] || (s.coding_plan ? 'Código & Dev' : 'Uso Pessoal')}</span></td>
+                <td data-sub-usd={s.price_usd_month ?? ''}>
+                  <span class="price-usd">
+                    {s.billing_type === 'payg'
+                      ? 'Pré-pago (sem mensalidade)'
+                      : s.price_usd_month !== null
+                        ? `${s.billing_type === 'monthly_from' ? 'A partir de ' : ''}$${s.price_usd_month.toFixed(2)}/mês`
+                        : 'Sem cotação verificada'}
+                  </span>
+                  {s.price_usd_month !== null && <span class="price-brl">R$ <span class="sub-brl-val">{brl(s.price_usd_month)}</span>/mês</span>}
                 </td>
                 <td style="font-size:0.82rem;color:rgba(255,255,255,0.68);">{s.notes_pt}</td>
               </tr>
@@ -263,11 +285,14 @@ const speedLabel: Record<string, string> = {
     };
 
     const chips = document.querySelectorAll('.filter-chip');
-    const rows = document.querySelectorAll('.rank-row');
+    const modelTbody = document.getElementById('models-tbody');
+    const rows = Array.from(document.querySelectorAll('.model-row'));
+    const subRows = Array.from(document.querySelectorAll('.sub-row'));
 
     function applyFilters() {
       let visibleIndex = 1;
-      rows.forEach(row => {
+      const currentRows = modelTbody ? Array.from(modelTbody.querySelectorAll('.model-row')) : rows;
+      currentRows.forEach(row => {
         const region = row.getAttribute('data-region');
         const quality = row.getAttribute('data-quality');
         const cost = row.getAttribute('data-cost');
@@ -286,7 +311,42 @@ const speedLabel: Record<string, string> = {
           }
         }
       });
+      subRows.forEach(row => {
+        const region = row.getAttribute('data-region');
+        const matchesRegion = activeFilters.region === 'all' || region === activeFilters.region;
+        if (row instanceof HTMLElement) {
+          row.style.display = matchesRegion ? '' : 'none';
+        }
+      });
     }
+
+    const sortButtons = document.querySelectorAll('.sort-btn');
+    const qualRank = { S: 0, A: 1, B: 2 };
+    sortButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const mode = btn.getAttribute('data-sort');
+        if (!mode || !modelTbody) return;
+        sortButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const items = Array.from(modelTbody.querySelectorAll('.model-row'));
+        items.sort((a, b) => {
+          const inpA = parseFloat(a.getAttribute('data-input') || '9999');
+          const inpB = parseFloat(b.getAttribute('data-input') || '9999');
+          if (mode === 'frontier') {
+            const qA = qualRank[a.getAttribute('data-quality') || 'B'] ?? 2;
+            const qB = qualRank[b.getAttribute('data-quality') || 'B'] ?? 2;
+            if (qA !== qB) return qA - qB;
+            const fA = parseInt(a.getAttribute('data-featured') || '0', 10);
+            const fB = parseInt(b.getAttribute('data-featured') || '0', 10);
+            if (fA !== fB) return fB - fA;
+            return inpB - inpA;
+          }
+          return inpA - inpB;
+        });
+        items.forEach(el => modelTbody.appendChild(el));
+        applyFilters();
+      });
+    });
 
     chips.forEach(chip => {
       chip.addEventListener('click', () => {
@@ -353,6 +413,15 @@ const speedLabel: Record<string, string> = {
         
         if (usdLabel) usdLabel.textContent = formatUSD(usdVal, currentResolution);
         if (brlValLabel) brlValLabel.textContent = formatBRL(usdVal, currentRate, currentResolution);
+      });
+      const subCells = document.querySelectorAll('[data-sub-usd]');
+      subCells.forEach(cell => {
+        const raw = cell.getAttribute('data-sub-usd');
+        if (!raw) return;
+        const usdVal = parseFloat(raw);
+        if (isNaN(usdVal)) return;
+        const brlEl = cell.querySelector('.sub-brl-val');
+        if (brlEl) brlEl.textContent = (usdVal * currentRate).toFixed(2).replace('.', ',');
       });
       if (headerRate) {
         headerRate.textContent = currentRate.toFixed(2).replace('.', ',');
@@ -648,7 +717,7 @@ const speedLabel: Record<string, string> = {
     border-radius: 8px;
   }
 
-  .seg-btn {
+  .seg-btn, .sort-btn {
     font-family: 'Outfit', sans-serif;
     font-size: 0.8rem;
     font-weight: 600;
@@ -661,11 +730,11 @@ const speedLabel: Record<string, string> = {
     transition: all 0.15s;
   }
 
-  .seg-btn:hover {
+  .seg-btn:hover, .sort-btn:hover {
     color: #fff;
   }
 
-  .seg-btn.active {
+  .seg-btn.active, .sort-btn.active {
     background: rgba(255, 255, 255, 0.08);
     color: #fff;
     box-shadow: 0 1px 3px rgba(0,0,0,0.2);

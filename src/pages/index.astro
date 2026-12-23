@@ -2,8 +2,8 @@
 import Layout from '../layouts/Layout.astro';
 import ranking from '../data/ranking.json';
 
-const cnModels = ranking.models.filter((m: any) => m.country === 'CN').slice(0, 5);
-const usModels = ranking.models.filter((m: any) => m.country === 'US').slice(0, 5);
+const cnModels = ranking.models.filter((m: any) => m.country === 'CN' && m.featured_frontier).slice(0, 5);
+const usModels = ranking.models.filter((m: any) => m.country === 'US' && m.featured_frontier).slice(0, 5);
 
 const modules = import.meta.glob('./en/posts/*.md', { eager: true });
 
