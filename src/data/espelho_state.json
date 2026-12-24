@@ -6,8 +6,12 @@
     5008,
     5078
   ],
-  "last_sync_at": "2026-12-23T18:16:00-03:00",
+  "last_sync_at": "2026-12-24T06:14:00-03:00",
   "mirrored_wp_ids": [
+    332150,
+    332328,
+    332021,
+    331911,
     331185,
     331452,
     331550,
@@ -41,6 +45,38 @@
     328522
   ],
   "items": [
+    {
+      "wp_id": 332150,
+      "date": "2026-12-24",
+      "origin_url": "https://www.ocafezinho.com/2026-12-24/resposta-pronta-da-ia-valoriza-o-professor-que-ensina-a-perguntar/",
+      "pt_slug": "20261224-resposta-pronta-ia-valoriza-professor-ensina-perguntar",
+      "en_slug": "20261224-ready-made-ai-answers-raise-value-of-teachers-who-teach-questioning",
+      "heroImage": "/hero/cz-332150-resposta-pronta-da-ia-valoriza-o-professor.jpg"
+    },
+    {
+      "wp_id": 332328,
+      "date": "2026-12-23",
+      "origin_url": "https://www.ocafezinho.com/2026-12-23/starlink-continua-limitado-em-areas-ocupadas-pela-russia-diz-a-spacex/",
+      "pt_slug": "20261223-starlink-continua-limitado-areas-ocupadas-russia-spacex",
+      "en_slug": "20261223-starlink-remains-restricted-in-russian-occupied-areas-spacex-says",
+      "heroImage": "/hero/cz-332328-starlink-continua-limitado-em-areas-ocupad.jpg"
+    },
+    {
+      "wp_id": 332021,
+      "date": "2026-12-23",
+      "origin_url": "https://www.ocafezinho.com/2026-12-23/diamandis-kurzweil-e-rowe-debatem-como-a-ia-muda-o-trabalho-e-quais-empregos-res/",
+      "pt_slug": "20261223-diamandis-kurzweil-rowe-ia-vai-mudar-todo-emprego-escritorio",
+      "en_slug": "20261223-diamandis-kurzweil-and-rowe-say-ai-will-reshape-every-office-job",
+      "heroImage": "/hero/cz-332021-diamandis-kurzweil-e-rowe-debatem-como-a-i.jpg"
+    },
+    {
+      "wp_id": 331911,
+      "date": "2026-12-23",
+      "origin_url": "https://www.ocafezinho.com/2026-12-23/eua-acham-chips-da-nvidia-em-drones-iranianos-apesar-do-veto-de-1995/",
+      "pt_slug": "20261223-eua-acham-chips-nvidia-drones-iranianos-apesar-veto-1995",
+      "en_slug": "20261223-us-finds-nvidia-chips-in-iranian-drones-despite-1995-ban",
+      "heroImage": "/hero/cz-331911-eua-acham-chips-da-nvidia-em-drones-irania.jpg"
+    },
     {
       "wp_id": 331185,
       "date": "2026-12-23",
