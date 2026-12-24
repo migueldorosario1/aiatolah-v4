@@ -6,8 +6,15 @@
     5008,
     5078
   ],
-  "last_sync_at": "2026-12-24T06:14:00-03:00",
+  "last_sync_at": "2026-12-24T18:14:00-03:00",
   "mirrored_wp_ids": [
+    330246,
+    332687,
+    332682,
+    332340,
+    332437,
+    332641,
+    332245,
     332150,
     332328,
     332021,
@@ -45,6 +52,62 @@
     328522
   ],
   "items": [
+    {
+      "wp_id": 330246,
+      "date": "2026-12-24",
+      "origin_url": "https://www.ocafezinho.com/2026-12-24/aperto-dos-eua-leva-contrabando-de-chips-da-nvidia-para-a-europa/",
+      "pt_slug": "20261224-aperto-eua-leva-contrabando-chips-nvidia-europa",
+      "en_slug": "20261224-us-crackdown-pushes-nvidia-chip-smuggling-to-europe",
+      "heroImage": "/hero/cz-330246-aperto-dos-eua-leva-contrabando-de-chips-da.jpg"
+    },
+    {
+      "wp_id": 332687,
+      "date": "2026-12-24",
+      "origin_url": "https://www.ocafezinho.com/2026-12-24/terapia-chinesa-contra-parkinson-criada-com-ia-obtem-aval-para-testes-nos-eua/",
+      "pt_slug": "20261224-terapia-chinesa-parkinson-criada-ia-obtem-aval-testes-eua",
+      "en_slug": "20261224-chinese-ai-designed-parkinsons-therapy-cleared-for-us-trials",
+      "heroImage": "/hero/cz-332687-terapia-chinesa-contra-parkinson-criada-com.jpg"
+    },
+    {
+      "wp_id": 332682,
+      "date": "2026-12-24",
+      "origin_url": "https://www.ocafezinho.com/2026-12-24/inteligencia-artificial-chinesa-domina-83-do-uso-de-modelos-abertos/",
+      "pt_slug": "20261224-inteligencia-artificial-chinesa-domina-83-uso-modelos-abertos",
+      "en_slug": "20261224-chinese-ai-dominates-83-percent-of-open-model-usage",
+      "heroImage": "/hero/cz-332682-inteligencia-artificial-chinesa-domina-83-do.jpg"
+    },
+    {
+      "wp_id": 332340,
+      "date": "2026-12-24",
+      "origin_url": "https://www.ocafezinho.com/2026-12-24/spacex-admite-ter-freado-o-starlink-na-ucrania-sem-dizer-quem-decidiu/",
+      "pt_slug": "20261224-ucrania-diz-nao-foi-avisada-antes-spacex-frear-starlink",
+      "en_slug": "20261224-ukraine-says-it-was-not-warned-before-spacex-throttled-starlink",
+      "heroImage": "/hero/cz-332340-spacex-admite-ter-freado-o-starlink-na-ucran.jpg"
+    },
+    {
+      "wp_id": 332437,
+      "date": "2026-12-24",
+      "origin_url": "https://www.ocafezinho.com/2026-12-24/google-exige-consentimento-gravado-para-clonagem-de-voz-no-gemini/",
+      "pt_slug": "20261224-google-exige-consentimento-gravado-clonagem-voz-gemini",
+      "en_slug": "20261224-google-requires-recorded-consent-for-gemini-voice-cloning",
+      "heroImage": "/hero/cz-332437-google-exige-consentimento-gravado-para-clon.jpg"
+    },
+    {
+      "wp_id": 332641,
+      "date": "2026-12-24",
+      "origin_url": "https://www.ocafezinho.com/2026-12-24/plataforma-chinesa-bloqueia-a-anthropic-por-raspagem-de-podcasts/",
+      "pt_slug": "20261224-plataforma-chinesa-bloqueia-anthropic-raspagem-podcasts",
+      "en_slug": "20261224-chinese-podcast-platform-blocks-anthropic-over-scraping",
+      "heroImage": "/hero/cz-332641-plataforma-chinesa-bloqueia-a-anthropic-por.jpg"
+    },
+    {
+      "wp_id": 332245,
+      "date": "2026-12-24",
+      "origin_url": "https://www.ocafezinho.com/2026-12-24/tarifaco-de-trump-empurra-exportacoes-do-brasil-para-a-europa/",
+      "pt_slug": "20261224-tarifaco-guerra-automacao-tres-choques-2026-economia-brasil",
+      "en_slug": "20261224-tariffs-war-and-ai-automation-three-shocks-hitting-brazil-economy-2026",
+      "heroImage": "/hero/cz-332245-tarifaco-de-trump-empurra-exportacoes-do-bra.jpg"
+    },
     {
       "wp_id": 332150,
       "date": "2026-12-24",
