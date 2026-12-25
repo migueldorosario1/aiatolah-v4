@@ -6,8 +6,11 @@
     5008,
     5078
   ],
-  "last_sync_at": "2026-12-25T09:18:00-03:00",
+  "last_sync_at": "2026-12-25T18:13:00-03:00",
   "mirrored_wp_ids": [
+    333415,
+    333402,
+    332972,
     333304,
     333298,
     333098,
@@ -55,6 +58,30 @@
     328522
   ],
   "items": [
+    {
+      "wp_id": 333415,
+      "date": "2026-12-25",
+      "origin_url": "https://www.ocafezinho.com/2026-12-25/hasan-ve-na-ia-a-aceleracao-das-contradicoes-do-capitalismo/",
+      "pt_slug": "20261225-hasan-piker-ia-acelera-contradicoes-capitalismo",
+      "en_slug": "20261225-streamer-hasan-piker-says-ai-accelerates-contradictions-of-capitalism",
+      "heroImage": "/hero/cz-333415-hasan-ve-na-ia-a-aceleracao-das-contradicoes.jpg"
+    },
+    {
+      "wp_id": 333402,
+      "date": "2026-12-25",
+      "origin_url": "https://www.ocafezinho.com/2026-12-25/sergey-levine-ve-a-robotica-como-problema-de-dados-e-nao-de-algoritmos/",
+      "pt_slug": "20261225-falta-robos-internet-dados-aprender-pesquisador-berkeley",
+      "en_slug": "20261225-robots-lack-an-internet-of-data-to-learn-from-berkeley-researcher-says",
+      "heroImage": "/hero/cz-333402-sergey-levine-ve-a-robotica-como-problema-de.jpg"
+    },
+    {
+      "wp_id": 332972,
+      "date": "2026-12-25",
+      "origin_url": "https://www.ocafezinho.com/2026-12-25/tsmc-estuda-entrar-no-mercado-de-memoria-a-pedido-da-nvidia-diz-jornal-taiwanes/",
+      "pt_slug": "20261225-tsmc-estuda-entrar-mercado-memoria-pedido-nvidia-jornal-taiwanes",
+      "en_slug": "20261225-tsmc-weighs-entering-memory-market-at-nvidia-request-taiwan-paper-says",
+      "heroImage": "/hero/cz-332972-tsmc-estuda-entrar-no-mercado-de-memoria-a-p.jpg"
+    },
     {
       "wp_id": 333304,
       "date": "2026-12-25",
