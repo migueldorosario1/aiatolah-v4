@@ -6,8 +6,11 @@
     5008,
     5078
   ],
-  "last_sync_at": "2026-12-24T18:14:00-03:00",
+  "last_sync_at": "2026-12-25T09:18:00-03:00",
   "mirrored_wp_ids": [
+    333304,
+    333298,
+    333098,
     330246,
     332687,
     332682,
@@ -52,6 +55,30 @@
     328522
   ],
   "items": [
+    {
+      "wp_id": 333304,
+      "date": "2026-12-25",
+      "origin_url": "https://www.ocafezinho.com/2026-12-25/cingapura-vai-acusar-a-megaspeed-de-movimentar-recursos-de-origem-criminosa/",
+      "pt_slug": "20261225-cingapura-vai-acusar-megaspeed-movimentar-recursos-origem-criminosa",
+      "en_slug": "20261225-singapore-to-charge-megaspeed-over-criminal-proceeds-in-nvidia-chip-probe",
+      "heroImage": "/hero/cz-333304-cingapura-vai-acusar-a-megaspeed-de-moviment.jpg"
+    },
+    {
+      "wp_id": 333298,
+      "date": "2026-12-25",
+      "origin_url": "https://www.ocafezinho.com/2026-12-25/guerras-de-2026-aceleram-a-virada-da-china-para-a-inteligencia-artificial-e-os-drones/",
+      "pt_slug": "20261225-guerras-2026-aceleram-virada-china-inteligencia-artificial-drones",
+      "en_slug": "20261225-wars-of-2026-accelerate-china-shift-to-ai-and-combat-drones",
+      "heroImage": "/hero/cz-333298-guerras-de-2026-aceleram-a-virada-da-china-p.jpg"
+    },
+    {
+      "wp_id": 333098,
+      "date": "2026-12-24",
+      "origin_url": "https://www.ocafezinho.com/2026-12-24/harari-ve-na-meditacao-um-antidoto-contra-a-demencia-coletiva-da-ia/",
+      "pt_slug": "20261224-harari-ve-meditacao-antidoto-contra-demencia-coletiva-ia",
+      "en_slug": "20261224-harari-sees-meditation-as-antidote-to-ai-collective-dementia",
+      "heroImage": "/hero/cz-333098-harari-ve-na-meditacao-um-antidoto-contra-a.jpg"
+    },
     {
       "wp_id": 330246,
       "date": "2026-12-24",
