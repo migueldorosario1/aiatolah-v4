@@ -6,8 +6,13 @@
     5008,
     5078
   ],
-  "last_sync_at": "2026-12-25T18:13:00-03:00",
+  "last_sync_at": "2026-12-26T18:13:00-03:00",
   "mirrored_wp_ids": [
+    334335,
+    334252,
+    334354,
+    333926,
+    334297,
     333415,
     333402,
     332972,
@@ -58,6 +63,46 @@
     328522
   ],
   "items": [
+    {
+      "wp_id": 334335,
+      "date": "2026-12-26",
+      "origin_url": "https://www.ocafezinho.com/2026-12-26/bytedance-transforma-inteligencia-artificial-em-negocio-bilionario-na-china/",
+      "pt_slug": "20261226-bytedance-transforma-inteligencia-artificial-negocio-bilionario-china",
+      "en_slug": "20261226-bytedance-turns-artificial-intelligence-into-multibillion-dollar-business-in-china",
+      "heroImage": "/hero/cz-334335-bytedance-transforma-inteligencia-artificial.jpg"
+    },
+    {
+      "wp_id": 334252,
+      "date": "2026-12-26",
+      "origin_url": "https://www.ocafezinho.com/2026-12-26/estudo-alerta-que-ia-pode-ampliar-desigualdade-de-genero-no-trabalho-na-india/",
+      "pt_slug": "20261226-estudo-alerta-ia-pode-ampliar-desigualdade-genero-trabalho-india",
+      "en_slug": "20261226-study-warns-ai-could-widen-gender-inequality-in-india-labor-market",
+      "heroImage": "/hero/cz-334252-estudo-alerta-que-ia-pode-ampliar-desigualda.jpg"
+    },
+    {
+      "wp_id": 334354,
+      "date": "2026-12-26",
+      "origin_url": "https://www.ocafezinho.com/2026-12-26/governo-de-sp-vai-monitorar-a-qualidade-da-agua-das-praias-com-satelites-e-ia/",
+      "pt_slug": "20261226-governo-sp-vai-monitorar-qualidade-agua-praias-satelites-ia",
+      "en_slug": "20261226-sao-paulo-state-to-monitor-beach-water-quality-with-satellites-and-ai",
+      "heroImage": "/hero/cz-334354-governo-de-sp-vai-monitorar-a-qualidade-da-a.jpg"
+    },
+    {
+      "wp_id": 333926,
+      "date": "2026-12-26",
+      "origin_url": "https://www.ocafezinho.com/2026-12-26/ataques-as-urnas-cresceram-apos-a-proclamacao-quase-sem-uso-de-ia-diz-aos-fatos/",
+      "pt_slug": "20261226-ia-apareceu-pouco-checagens-fraude-urnas-aos-fatos",
+      "en_slug": "20261226-ai-played-small-role-in-brazil-voting-machine-fraud-fact-checks-aos-fatos-says",
+      "heroImage": "/hero/cz-333926-ataques-as-urnas-cresceram-apos-a-proclamaca.jpg"
+    },
+    {
+      "wp_id": 334297,
+      "date": "2026-12-26",
+      "origin_url": "https://www.ocafezinho.com/2026-12-26/washington-fecha-o-cerco-aos-dados-que-treinam-a-inteligencia-artificial-chinesa/",
+      "pt_slug": "20261226-washington-fecha-cerco-dados-treinam-inteligencia-artificial-chinesa",
+      "en_slug": "20261226-washington-tightens-blockade-on-training-data-for-chinese-ai",
+      "heroImage": "/hero/cz-334297-washington-fecha-o-cerco-aos-dados-que-trein.jpg"
+    },
     {
       "wp_id": 333415,
       "date": "2026-12-25",
