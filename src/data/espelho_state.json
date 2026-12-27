@@ -6,8 +6,9 @@
     5008,
     5078
   ],
-  "last_sync_at": "2026-12-26T18:13:00-03:00",
+  "last_sync_at": "2026-12-27T06:12:00-03:00",
   "mirrored_wp_ids": [
+    335172,
     334335,
     334252,
     334354,
@@ -63,6 +64,14 @@
     328522
   ],
   "items": [
+    {
+      "wp_id": 335172,
+      "date": "2026-12-27",
+      "origin_url": "https://www.ocafezinho.com/2026-12-27/lucro-industrial-da-china-cresce-148-em-2026-com-avanco-da-inteligencia-artificial/",
+      "pt_slug": "20261227-lucro-industrial-china-cresce-148-2026-avanco-inteligencia-artificial",
+      "en_slug": "20261227-china-industrial-profits-climb-14-8-percent-in-2026-driven-by-ai",
+      "heroImage": "/hero/cz-335172-lucro-industrial-da-china-cresce-148-em-2026.jpg"
+    },
     {
       "wp_id": 334335,
       "date": "2026-12-26",
