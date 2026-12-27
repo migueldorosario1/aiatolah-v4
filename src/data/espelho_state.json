@@ -6,8 +6,13 @@
     5008,
     5078
   ],
-  "last_sync_at": "2026-12-27T06:12:00-03:00",
+  "last_sync_at": "2026-12-27T18:13:00-03:00",
   "mirrored_wp_ids": [
+    335426,
+    331238,
+    335006,
+    335242,
+    335193,
     335172,
     334335,
     334252,
@@ -64,6 +69,46 @@
     328522
   ],
   "items": [
+    {
+      "wp_id": 335426,
+      "date": "2026-12-27",
+      "origin_url": "https://www.ocafezinho.com/2026-12-27/hasan-ve-hipocrisia-na-anthropic-e-alerta-para-atrofia-cognitiva-causada-pela-ia/",
+      "pt_slug": "20261227-hasan-piker-hipocrisia-anthropic-atrofia-cognitiva-ia",
+      "en_slug": "20261227-streamer-hasan-piker-calls-out-anthropic-hypocrisy-warns-of-ai-cognitive-atrophy",
+      "heroImage": "/hero/cz-335426-hasan-ve-hipocrisia-na-anthropic-e-alerta-pa.jpg"
+    },
+    {
+      "wp_id": 331238,
+      "date": "2026-12-27",
+      "origin_url": "https://www.ocafezinho.com/2026-12-27/moonshot-lanca-modelo-de-ia-que-diz-rodar-em-chips-chineses/",
+      "pt_slug": "20261227-moonshot-lanca-modelo-leve-ia-rodar-chips-chineses",
+      "en_slug": "20261227-china-moonshot-ai-launches-kimi-k3-2-flash-built-for-domestic-chips",
+      "heroImage": "/hero/cz-331238-moonshot-lanca-modelo-de-ia-que-diz-rodar-em.jpg"
+    },
+    {
+      "wp_id": 335006,
+      "date": "2026-12-27",
+      "origin_url": "https://www.ocafezinho.com/2026-12-27/saida-do-muse-no-instagram-cobra-preco-maior-que-no-whatsapp/",
+      "pt_slug": "20261227-como-desligar-muse-agente-ia-meta-whatsapp-instagram",
+      "en_slug": "20261227-how-to-disconnect-meta-muse-ai-agent-from-whatsapp-and-instagram",
+      "heroImage": "/hero/cz-335006-saida-do-muse-no-instagram-cobra-preco-maior.jpg"
+    },
+    {
+      "wp_id": 335242,
+      "date": "2026-12-27",
+      "origin_url": "https://www.ocafezinho.com/2026-12-27/desenvolvedores-chineses-fecham-a-porta-a-anthropic/",
+      "pt_slug": "20261227-desenvolvedores-chineses-fecham-porta-anthropic",
+      "en_slug": "20261227-chinese-developers-lock-anthropic-out-with-no-claude-open-source-license",
+      "heroImage": "/hero/cz-335242-desenvolvedores-chineses-fecham-a-porta-a-an.jpg"
+    },
+    {
+      "wp_id": 335193,
+      "date": "2026-12-27",
+      "origin_url": "https://www.ocafezinho.com/2026-12-27/uso-diario-da-inteligencia-artificial-na-china-cresce-mais-de-12-mil-vezes/",
+      "pt_slug": "20261227-uso-diario-inteligencia-artificial-china-cresce-12-mil-vezes",
+      "en_slug": "20261227-china-daily-ai-token-usage-surges-more-than-12000-fold",
+      "heroImage": "/hero/cz-335193-uso-diario-da-inteligencia-artificial-na-chi.jpg"
+    },
     {
       "wp_id": 335172,
       "date": "2026-12-27",
