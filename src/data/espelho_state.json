@@ -6,8 +6,13 @@
     5008,
     5078
   ],
-  "last_sync_at": "2026-12-28T06:15:00-03:00",
+  "last_sync_at": "2026-12-28T18:14:00-03:00",
   "mirrored_wp_ids": [
+    336415,
+    336382,
+    336392,
+    336349,
+    335825,
     335254,
     335617,
     335426,
@@ -71,6 +76,46 @@
     328522
   ],
   "items": [
+    {
+      "wp_id": 336415,
+      "date": "2026-12-28",
+      "origin_url": "https://www.ocafezinho.com/2026-12-28/promotores-de-cingapura-acusam-empresa-por-desvio-de-chips-da-nvidia/",
+      "pt_slug": "20261228-promotores-cingapura-acusam-megaspeed-desvio-chips-nvidia",
+      "en_slug": "20261228-singapore-prosecutors-charge-megaspeed-over-nvidia-chip-server-diversion",
+      "heroImage": "/hero/cz-336415-promotores-de-cingapura-acusam-empresa-por-d.jpg"
+    },
+    {
+      "wp_id": 336382,
+      "date": "2026-12-28",
+      "origin_url": "https://www.ocafezinho.com/2026-12-28/elon-musk-ve-na-expansao-da-consciencia-o-sentido-da-vida-e-alerta-para-os-risco/",
+      "pt_slug": "20261228-musk-criou-openai-apos-ser-chamado-especista-larry-page",
+      "en_slug": "20261228-musk-says-he-founded-openai-after-larry-page-called-him-a-speciesist",
+      "heroImage": "/hero/cz-336382-elon-musk-ve-na-expansao-da-consciencia-o-se.jpg"
+    },
+    {
+      "wp_id": 336392,
+      "date": "2026-12-28",
+      "origin_url": "https://www.ocafezinho.com/2026-12-28/pinker-ve-histeria-em-alertas-sobre-ia-e-defende-botao-de-desligamento/",
+      "pt_slug": "20261228-pinker-ve-histeria-alertas-ia-defende-botao-desligamento",
+      "en_slug": "20261228-steven-pinker-dismisses-ai-doom-hysteria-backs-engineering-kill-switch",
+      "heroImage": "/hero/cz-336392-pinker-ve-histeria-em-alertas-sobre-ia-e-def.jpg"
+    },
+    {
+      "wp_id": 336349,
+      "date": "2026-12-28",
+      "origin_url": "https://www.ocafezinho.com/2026-12-28/pequim-abre-debate-sobre-primeira-lei-nacional-de-inteligencia-artificial/",
+      "pt_slug": "20261228-pequim-abre-debate-primeira-lei-nacional-inteligencia-artificial",
+      "en_slug": "20261228-beijing-opens-legislative-review-of-china-first-national-ai-law",
+      "heroImage": "/hero/cz-336349-pequim-abre-debate-sobre-primeira-lei-nacion.jpg"
+    },
+    {
+      "wp_id": 335825,
+      "date": "2026-12-28",
+      "origin_url": "https://www.ocafezinho.com/2026-12-28/miniatura-dinamica-do-youtube-adapta-capas-a-cada-grupo-de-publico/",
+      "pt_slug": "20261228-miniatura-dinamica-youtube-adapta-capas-cada-grupo-publico",
+      "en_slug": "20261228-youtube-dynamic-thumbnails-adapt-video-covers-to-each-audience-group",
+      "heroImage": "/hero/cz-335825-miniatura-dinamica-do-youtube-adapta-capas-a.jpg"
+    },
     {
       "wp_id": 335254,
       "date": "2026-12-27",
