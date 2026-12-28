@@ -1,31 +1,10 @@
 {
   "schema_version": "1.3.0",
-  "updated_at": "2026-12-23",
-  "usd_brl": 6.05,
+  "updated_at": "2026-12-28",
+  "usd_brl": 5.65,
   "note": "Official direct API rates per 1M tokens (USD) verified Dec 2026. Off-peak rates shown where tiered (e.g. DeepSeek UTC windows); unverified rates display 'Unverified pricing' (never $0.00).",
   "note_pt": "Tarifas oficiais de API direta por 1 milhão de tokens (USD/BRL) verificadas em Dez/2026. Para faixas horárias (ex.: DeepSeek), exibe tarifa fora de pico com nota de pico UTC; campos sem verificação exibem 'Sem cotação verificada' (nunca R$ 0,00).",
   "models": [
-    {
-      "id": "gpt-6-luna",
-      "canonical_sku": "gpt-6-luna",
-      "name": "GPT-6 Luna",
-      "provider": "OpenAI",
-      "country": "US",
-      "flag": "🇺🇸",
-      "input_usd": 0.10,
-      "output_usd": 0.50,
-      "cache_hit_usd": null,
-      "context_k": 400,
-      "quality": "A",
-      "speed": "Very Fast",
-      "open_source": false,
-      "featured_frontier": false,
-      "tags": ["lightweight", "Batch -50%"],
-      "tier_note_en": "Direct OpenAI API · Batch/Flex 50% off",
-      "tier_note_pt": "API direta OpenAI · Batch/Flex com 50% de desconto",
-      "link": "https://openai.com/api/pricing/",
-      "verified_at": "2026-12-23"
-    },
     {
       "id": "claude-haiku-5-5",
       "canonical_sku": "claude-haiku-5-5",
@@ -33,19 +12,46 @@
       "provider": "Anthropic",
       "country": "US",
       "flag": "🇺🇸",
-      "input_usd": 0.10,
-      "output_usd": 0.50,
+      "input_usd": 0.1,
+      "output_usd": 0.5,
       "cache_hit_usd": 0.01,
       "context_k": 200,
       "quality": "A",
       "speed": "Very Fast",
       "open_source": false,
       "featured_frontier": false,
-      "tags": ["fast", "low cost"],
+      "tags": [
+        "fast",
+        "low cost"
+      ],
       "tier_note_en": "Prompts <100k tokens ($0.50/M above 100k) · Direct Anthropic API",
       "tier_note_pt": "Prompts <100k tokens ($0,50/M acima de 100k) · API direta Anthropic",
       "link": "https://www.anthropic.com/pricing",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
+    },
+    {
+      "id": "gpt-6-luna",
+      "canonical_sku": "gpt-6-luna",
+      "name": "GPT-6 Luna",
+      "provider": "OpenAI",
+      "country": "US",
+      "flag": "🇺🇸",
+      "input_usd": 0.1,
+      "output_usd": 0.5,
+      "cache_hit_usd": 0.01,
+      "context_k": 400,
+      "quality": "A",
+      "speed": "Very Fast",
+      "open_source": false,
+      "featured_frontier": false,
+      "tags": [
+        "lightweight",
+        "Batch -50%"
+      ],
+      "tier_note_en": "Direct OpenAI API · Batch/Flex 50% off",
+      "tier_note_pt": "API direta OpenAI · Batch/Flex com 50% de desconto",
+      "link": "https://openai.com/api/pricing/",
+      "verified_at": "2026-12-28"
     },
     {
       "id": "qwen3-8-flash",
@@ -62,11 +68,14 @@
       "speed": "Very Fast",
       "open_source": true,
       "featured_frontier": false,
-      "tags": ["ultra-fast", "Alibaba Cloud"],
+      "tags": [
+        "ultra-fast",
+        "Alibaba Cloud"
+      ],
       "tier_note_en": "Alibaba Cloud Model Studio direct API",
       "tier_note_pt": "API direta Alibaba Cloud Model Studio",
       "link": "https://www.alibabacloud.com/help/en/model-studio/models",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
     },
     {
       "id": "glm-5-3-flash",
@@ -76,18 +85,21 @@
       "country": "CN",
       "flag": "🇨🇳",
       "input_usd": 0.15,
-      "output_usd": 0.50,
+      "output_usd": 0.5,
       "cache_hit_usd": 0.03,
       "context_k": 128,
       "quality": "A",
       "speed": "Very Fast",
       "open_source": true,
       "featured_frontier": false,
-      "tags": ["vision", "open weights"],
+      "tags": [
+        "vision",
+        "open weights"
+      ],
       "tier_note_en": "Direct Z.ai API · Cached input $0.03",
       "tier_note_pt": "API direta Z.ai · Cache de entrada $0,03",
       "link": "https://docs.z.ai/",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
     },
     {
       "id": "deepseek-flash",
@@ -97,20 +109,23 @@
       "country": "CN",
       "flag": "🇨🇳",
       "input_usd": 0.15,
-      "output_usd": 0.60,
-      "peak_input_usd": 0.30,
-      "peak_output_usd": 1.20,
+      "output_usd": 0.6,
+      "peak_input_usd": 0.3,
+      "peak_output_usd": 1.2,
       "cache_hit_usd": 0.003,
       "context_k": 1000,
       "quality": "S",
       "speed": "Very Fast",
       "open_source": true,
       "featured_frontier": true,
-      "tags": ["1M ctx + vision", "best value"],
+      "tags": [
+        "1M ctx + vision",
+        "best value"
+      ],
       "tier_note_en": "Off-peak rate · Peak (01–04 & 06–10 UTC weekdays): $0.30/$1.20 · Cache hit $0.003",
       "tier_note_pt": "Fora de pico · Pico (01–04h e 06–10h UTC úteis): $0,30/$1,20 · Cache $0,003",
       "link": "https://api-docs.deepseek.com/quick_start/pricing/",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
     },
     {
       "id": "minimax-m3-1-flash",
@@ -120,18 +135,21 @@
       "country": "CN",
       "flag": "🇨🇳",
       "input_usd": 0.15,
-      "output_usd": 0.60,
+      "output_usd": 0.6,
       "cache_hit_usd": 0.015,
       "context_k": 512,
       "quality": "A",
       "speed": "Very Fast",
       "open_source": false,
       "featured_frontier": false,
-      "tags": ["512K ctx", "low cost"],
+      "tags": [
+        "512K ctx",
+        "low cost"
+      ],
       "tier_note_en": "Direct MiniMax API · Cache read $0.015",
       "tier_note_pt": "API direta MiniMax · Leitura de cache $0,015",
       "link": "https://www.minimax.io/platform",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
     },
     {
       "id": "mistral-small-4",
@@ -141,18 +159,21 @@
       "country": "FR",
       "flag": "🇫🇷",
       "input_usd": 0.15,
-      "output_usd": 0.60,
+      "output_usd": 0.6,
       "cache_hit_usd": null,
       "context_k": 128,
       "quality": "A",
       "speed": "Very Fast",
       "open_source": true,
       "featured_frontier": false,
-      "tags": ["open weights", "Europe"],
+      "tags": [
+        "open weights",
+        "Europe"
+      ],
       "tier_note_en": "La Plateforme direct API · Hybrid general model",
       "tier_note_pt": "API direta La Plateforme · Modelo híbrido europeu",
       "link": "https://mistral.ai/pricing",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
     },
     {
       "id": "llama-4-maverick",
@@ -169,11 +190,38 @@
       "speed": "Fast",
       "open_source": true,
       "featured_frontier": false,
-      "tags": ["open weights", "128 experts MoE"],
+      "tags": [
+        "open weights",
+        "128 experts MoE"
+      ],
       "tier_note_en": "Reference third-party hosted rate (open weights, no direct Meta token billing)",
       "tier_note_pt": "Referência hospedada em terceiros (pesos abertos, sem cobrança direta da Meta)",
       "link": "https://www.llama.com/",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
+    },
+    {
+      "id": "kimi-k3-2-flash",
+      "canonical_sku": "kimi-k3.2-flash",
+      "name": "Kimi K3.2 Flash",
+      "provider": "Moonshot AI",
+      "country": "CN",
+      "flag": "🇨🇳",
+      "input_usd": 0.3,
+      "output_usd": 1.2,
+      "cache_hit_usd": 0.006,
+      "context_k": 1000,
+      "quality": "S",
+      "speed": "Very Fast",
+      "open_source": false,
+      "featured_frontier": false,
+      "tags": [
+        "1M ctx + video",
+        "CN chips optimized"
+      ],
+      "tier_note_en": "Launched Dec 22, 2026 · Native text/image/video · Cache read $0.006 · Runs on Chinese silicon",
+      "tier_note_pt": "Lançado em 22/12/2026 · Texto/imagem/vídeo · Cache $0,006 · Otimizado para chips chineses",
+      "link": "https://platform.moonshot.ai/docs/pricing/chat",
+      "verified_at": "2026-12-28"
     },
     {
       "id": "qwen3-7-plus",
@@ -182,19 +230,22 @@
       "provider": "Alibaba",
       "country": "CN",
       "flag": "🇨🇳",
-      "input_usd": 0.40,
-      "output_usd": 1.60,
+      "input_usd": 0.4,
+      "output_usd": 1.6,
       "cache_hit_usd": 0.08,
       "context_k": 256,
       "quality": "A",
       "speed": "Fast",
       "open_source": false,
       "featured_frontier": false,
-      "tags": ["balanced", "Alibaba Cloud"],
+      "tags": [
+        "balanced",
+        "Alibaba Cloud"
+      ],
       "tier_note_en": "Model Studio API · Cache hit $0.08",
       "tier_note_pt": "API Model Studio · Cache de entrada $0,08",
       "link": "https://www.alibabacloud.com/help/en/model-studio/models",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
     },
     {
       "id": "mistral-large-3",
@@ -203,19 +254,22 @@
       "provider": "Mistral AI",
       "country": "FR",
       "flag": "🇫🇷",
-      "input_usd": 0.50,
-      "output_usd": 1.50,
+      "input_usd": 0.5,
+      "output_usd": 1.5,
       "cache_hit_usd": null,
       "context_k": 256,
       "quality": "A",
       "speed": "Fast",
       "open_source": true,
       "featured_frontier": false,
-      "tags": ["open weights MoE", "Europe"],
+      "tags": [
+        "open weights MoE",
+        "Europe"
+      ],
       "tier_note_en": "La Plateforme workhorse MoE · Batch output -50%",
       "tier_note_pt": "MoE de alto volume na La Plateforme · Batch saída -50%",
       "link": "https://mistral.ai/pricing",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
     },
     {
       "id": "deepseek-v4-pro",
@@ -234,11 +288,38 @@
       "speed": "Medium",
       "open_source": true,
       "featured_frontier": true,
-      "tags": ["frontier CN", "1M ctx reasoning"],
+      "tags": [
+        "frontier CN",
+        "1M ctx reasoning"
+      ],
       "tier_note_en": "Off-peak rate · Peak (01–04 & 06–10 UTC weekdays): $1.32/$3.96 · Cache hit $0.022",
       "tier_note_pt": "Fora de pico · Pico (01–04h e 06–10h UTC úteis): $1,32/$3,96 · Cache $0,022",
       "link": "https://api-docs.deepseek.com/quick_start/pricing/",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
+    },
+    {
+      "id": "gemini-3-8-flash",
+      "canonical_sku": "gemini-3.8-flash",
+      "name": "Gemini 3.8 Flash",
+      "provider": "Google",
+      "country": "US",
+      "flag": "🇺🇸",
+      "input_usd": 0.75,
+      "output_usd": 3.75,
+      "cache_hit_usd": 0.075,
+      "context_k": 1000,
+      "quality": "A",
+      "speed": "Very Fast",
+      "open_source": false,
+      "featured_frontier": false,
+      "tags": [
+        "1M ctx",
+        "multimodal"
+      ],
+      "tier_note_en": "Intro rate through Dec 31, 2026 ($1.50/$7.50 standard from Jan 1, 2027) · Cache $0.075 · Batch -50%",
+      "tier_note_pt": "Tarifa promocional até 31/12/2026 ($1,50/$7,50 padrão a partir de 01/01/2027) · Cache $0,075 · Batch -50%",
+      "link": "https://ai.google.dev/pricing",
+      "verified_at": "2026-12-28"
     },
     {
       "id": "minimax-m4",
@@ -247,19 +328,22 @@
       "provider": "MiniMax",
       "country": "CN",
       "flag": "🇨🇳",
-      "input_usd": 0.80,
-      "output_usd": 3.10,
-      "cache_hit_usd": 0.04,
+      "input_usd": 0.8,
+      "output_usd": 3.1,
+      "cache_hit_usd": 0.05,
       "context_k": 1000,
       "quality": "S",
       "speed": "Fast",
       "open_source": true,
       "featured_frontier": true,
-      "tags": ["2.74T MoE", "adaptive thinking"],
-      "tier_note_en": "Standard API ($0.80/$3.10) · Cache read ~$0.04 · High-speed tiers higher",
-      "tier_note_pt": "API padrão ($0,80/$3,10) · Cache ~$0,04 · Variantes turbo possuem faixa superior",
+      "tags": [
+        "2.74T MoE",
+        "adaptive thinking"
+      ],
+      "tier_note_en": "Standard API ($0.80/$3.10) · Cache read $0.05 · High-speed tiers higher",
+      "tier_note_pt": "API padrão ($0,80/$3,10) · Cache $0,05 · Variantes turbo possuem faixa superior",
       "link": "https://www.minimax.io/platform",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
     },
     {
       "id": "kimi-k2-6",
@@ -269,18 +353,21 @@
       "country": "CN",
       "flag": "🇨🇳",
       "input_usd": 0.95,
-      "output_usd": 4.00,
+      "output_usd": 4.0,
       "cache_hit_usd": null,
       "context_k": 256,
       "quality": "S",
       "speed": "Fast",
       "open_source": true,
       "featured_frontier": false,
-      "tags": ["agentic", "open weights"],
+      "tags": [
+        "agentic",
+        "open weights"
+      ],
       "tier_note_en": "Direct Moonshot API · Long-horizon coding & agents",
       "tier_note_pt": "API direta Moonshot · Código e agentes de longo horizonte",
       "link": "https://platform.moonshot.ai/docs/pricing/chat",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
     },
     {
       "id": "gpt-6-1-terra",
@@ -289,19 +376,22 @@
       "provider": "OpenAI",
       "country": "US",
       "flag": "🇺🇸",
-      "input_usd": 1.00,
-      "output_usd": 5.00,
-      "cache_hit_usd": null,
+      "input_usd": 1.0,
+      "output_usd": 5.0,
+      "cache_hit_usd": 0.05,
       "context_k": 400,
       "quality": "A",
       "speed": "Fast",
       "open_source": false,
       "featured_frontier": false,
-      "tags": ["balanced", "OpenAI"],
+      "tags": [
+        "balanced",
+        "OpenAI"
+      ],
       "tier_note_en": "Direct OpenAI API · Batch/Flex -50%",
       "tier_note_pt": "API direta OpenAI · Batch/Flex -50%",
       "link": "https://openai.com/api/pricing/",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
     },
     {
       "id": "grok-4-3",
@@ -311,18 +401,21 @@
       "country": "US",
       "flag": "🇺🇸",
       "input_usd": 1.25,
-      "output_usd": 2.50,
+      "output_usd": 2.5,
       "cache_hit_usd": null,
       "context_k": 500,
       "quality": "A",
       "speed": "Fast",
       "open_source": false,
       "featured_frontier": false,
-      "tags": ["500K ctx", "real-time"],
+      "tags": [
+        "500K ctx",
+        "real-time"
+      ],
       "tier_note_en": "Prompts <200K tokens ($2.50/$5.00 at >=200K)",
       "tier_note_pt": "Prompts <200K tokens ($2,50/$5,00 a partir de 200K)",
       "link": "https://docs.x.ai/docs/models",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
     },
     {
       "id": "mistral-large-4",
@@ -339,11 +432,14 @@
       "speed": "Fast",
       "open_source": false,
       "featured_frontier": false,
-      "tags": ["EU flagship", "1M ctx preview"],
+      "tags": [
+        "EU flagship",
+        "1M ctx preview"
+      ],
       "tier_note_en": "Multimodal & advanced reasoning · Cached input ~10% of base",
       "tier_note_pt": "Flagship europeu multimodal · Cache ~10% da entrada",
       "link": "https://mistral.ai/pricing",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
     },
     {
       "id": "glm-5-4",
@@ -352,19 +448,22 @@
       "provider": "Zhipu AI (Z.ai)",
       "country": "CN",
       "flag": "🇨🇳",
-      "input_usd": 1.40,
-      "output_usd": 4.40,
+      "input_usd": 1.4,
+      "output_usd": 4.4,
       "cache_hit_usd": 0.26,
       "context_k": 1000,
       "quality": "S",
       "speed": "Fast",
       "open_source": false,
       "featured_frontier": true,
-      "tags": ["frontier CN", "vision + coding"],
+      "tags": [
+        "frontier CN",
+        "vision + coding"
+      ],
       "tier_note_en": "Direct Z.ai API · Cached input $0.26 · Also in GLM Coding Plans",
       "tier_note_pt": "API direta Z.ai · Cache $0,26 · Incluído nos GLM Coding Plans",
       "link": "https://docs.z.ai/",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
     },
     {
       "id": "qwen4-max",
@@ -373,61 +472,22 @@
       "provider": "Alibaba",
       "country": "CN",
       "flag": "🇨🇳",
-      "input_usd": 1.50,
-      "output_usd": 4.50,
+      "input_usd": 1.5,
+      "output_usd": 4.5,
       "cache_hit_usd": 0.075,
       "context_k": 1000,
       "quality": "S",
       "speed": "Fast",
       "open_source": false,
       "featured_frontier": true,
-      "tags": ["2.4T MoE", "Alibaba flagship"],
+      "tags": [
+        "2.4T MoE",
+        "Alibaba flagship"
+      ],
       "tier_note_en": "International Singapore endpoint ($1.50/$4.50) · Cache hit $0.075 · Regional US/EU ~$1.41/$4.24",
       "tier_note_pt": "Endpoint internacional Singapura ($1,50/$4,50) · Cache $0,075 · EUA/UE ~$1,41/$4,24",
       "link": "https://www.alibabacloud.com/help/en/model-studio/models",
-      "verified_at": "2026-12-23"
-    },
-    {
-      "id": "gemini-4-neon",
-      "canonical_sku": "gemini-4-neon",
-      "name": "Gemini 4 Neon",
-      "provider": "Google",
-      "country": "US",
-      "flag": "🇺🇸",
-      "input_usd": 1.50,
-      "output_usd": 7.50,
-      "cache_hit_usd": null,
-      "context_k": 1000,
-      "quality": "S",
-      "speed": "Very Fast",
-      "open_source": false,
-      "featured_frontier": false,
-      "tags": ["1M ctx", "fast frontier"],
-      "tier_note_en": "Base global tier ($1.50–$3.00 in / up to $15 out by routing) · Batch -50%",
-      "tier_note_pt": "Faixa base global ($1,50–$3,00 entrada / até $15 saída por região) · Batch -50%",
-      "link": "https://ai.google.dev/pricing",
-      "verified_at": "2026-12-23"
-    },
-    {
-      "id": "gemini-3-8-flash",
-      "canonical_sku": "gemini-3.8-flash",
-      "name": "Gemini 3.8 Flash",
-      "provider": "Google",
-      "country": "US",
-      "flag": "🇺🇸",
-      "input_usd": 1.50,
-      "output_usd": 7.50,
-      "cache_hit_usd": null,
-      "context_k": 1000,
-      "quality": "A",
-      "speed": "Very Fast",
-      "open_source": false,
-      "featured_frontier": false,
-      "tags": ["1M ctx", "multimodal"],
-      "tier_note_en": "Standard paid tier (post-introductory pricing) · Batch -50%",
-      "tier_note_pt": "Tarifa padrão paga (pós-promocional) · Batch -50%",
-      "link": "https://ai.google.dev/pricing",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
     },
     {
       "id": "mistral-medium-3-5",
@@ -436,19 +496,22 @@
       "provider": "Mistral AI",
       "country": "FR",
       "flag": "🇫🇷",
-      "input_usd": 1.50,
-      "output_usd": 7.50,
+      "input_usd": 1.5,
+      "output_usd": 7.5,
       "cache_hit_usd": null,
       "context_k": 256,
       "quality": "S",
       "speed": "Fast",
       "open_source": false,
       "featured_frontier": false,
-      "tags": ["dense coding", "Europe"],
+      "tags": [
+        "dense coding",
+        "Europe"
+      ],
       "tier_note_en": "Dense flagship for heavy coding & reasoning · La Plateforme API",
       "tier_note_pt": "Modelo denso para código e raciocínio pesado · API La Plateforme",
       "link": "https://mistral.ai/pricing",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
     },
     {
       "id": "grok-4-7",
@@ -457,40 +520,22 @@
       "provider": "xAI",
       "country": "US",
       "flag": "🇺🇸",
-      "input_usd": 2.00,
-      "output_usd": 6.00,
-      "cache_hit_usd": 0.50,
+      "input_usd": 2.0,
+      "output_usd": 6.0,
+      "cache_hit_usd": 0.5,
       "context_k": 500,
       "quality": "S",
       "speed": "Fast",
       "open_source": false,
       "featured_frontier": true,
-      "tags": ["xAI flagship", "500K ctx"],
+      "tags": [
+        "xAI flagship",
+        "500K ctx"
+      ],
       "tier_note_en": "Standard <200K ($2/$6; >=200K doubles to $4/$12) · Cache $0.50",
       "tier_note_pt": "Padrão <200K ($2/$6; >=200K dobra para $4/$12) · Cache $0,50",
       "link": "https://docs.x.ai/docs/models",
-      "verified_at": "2026-12-23"
-    },
-    {
-      "id": "gpt-6-2-sol",
-      "canonical_sku": "gpt-6.2-sol",
-      "name": "GPT-6.2 Sol",
-      "provider": "OpenAI",
-      "country": "US",
-      "flag": "🇺🇸",
-      "input_usd": 2.00,
-      "output_usd": 10.00,
-      "cache_hit_usd": null,
-      "context_k": 1000,
-      "quality": "S",
-      "speed": "Fast",
-      "open_source": false,
-      "featured_frontier": false,
-      "tags": ["workhorse frontier", "1M ctx"],
-      "tier_note_en": "Direct OpenAI API · Long-context tier >272K · Batch -50%",
-      "tier_note_pt": "API direta OpenAI · Faixa longa >272K tokens · Batch -50%",
-      "link": "https://openai.com/api/pricing/",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
     },
     {
       "id": "claude-sonnet-5-6",
@@ -499,19 +544,94 @@
       "provider": "Anthropic",
       "country": "US",
       "flag": "🇺🇸",
-      "input_usd": 2.00,
-      "output_usd": 10.00,
-      "cache_hit_usd": 0.10,
+      "input_usd": 2.0,
+      "output_usd": 10.0,
+      "cache_hit_usd": 0.1,
       "context_k": 1000,
       "quality": "S",
       "speed": "Fast",
       "open_source": false,
       "featured_frontier": true,
-      "tags": ["1M ctx", "coding + writing"],
+      "tags": [
+        "1M ctx",
+        "coding + writing"
+      ],
       "tier_note_en": "Direct Anthropic API · Cache read $0.10–$0.20 · US-only routing 1.1x",
       "tier_note_pt": "API direta Anthropic · Cache de leitura $0,10–$0,20 · Rota exclusiva EUA 1,1x",
       "link": "https://www.anthropic.com/pricing",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
+    },
+    {
+      "id": "gpt-6-2-sol",
+      "canonical_sku": "gpt-6.2-sol",
+      "name": "GPT-6.2 Sol",
+      "provider": "OpenAI",
+      "country": "US",
+      "flag": "🇺🇸",
+      "input_usd": 2.0,
+      "output_usd": 10.0,
+      "cache_hit_usd": 0.1,
+      "context_k": 1000,
+      "quality": "S",
+      "speed": "Fast",
+      "open_source": false,
+      "featured_frontier": false,
+      "tags": [
+        "workhorse frontier",
+        "1M ctx"
+      ],
+      "tier_note_en": "Direct OpenAI API · Long-context tier >272K · Batch -50%",
+      "tier_note_pt": "API direta OpenAI · Faixa longa >272K tokens · Batch -50%",
+      "link": "https://openai.com/api/pricing/",
+      "verified_at": "2026-12-28"
+    },
+    {
+      "id": "kimi-k3-1-pro",
+      "canonical_sku": "kimi-k3.1-pro",
+      "name": "Kimi K3.1 Pro",
+      "provider": "Moonshot AI",
+      "country": "CN",
+      "flag": "🇨🇳",
+      "input_usd": 2.0,
+      "output_usd": 10.0,
+      "cache_hit_usd": null,
+      "context_k": 256,
+      "quality": "S",
+      "speed": "Fast",
+      "open_source": false,
+      "featured_frontier": false,
+      "tags": [
+        "Moonshot flagship",
+        "reasoning"
+      ],
+      "tier_note_en": "Direct Moonshot API · Frontier reasoning tier below K3 legacy list",
+      "tier_note_pt": "API direta Moonshot · Raciocínio de fronteira abaixo da tabela legada do K3",
+      "link": "https://platform.moonshot.ai/docs/pricing/chat",
+      "verified_at": "2026-12-28"
+    },
+    {
+      "id": "gemini-4-neon",
+      "canonical_sku": "gemini-4-neon",
+      "name": "Gemini 4 Neon",
+      "provider": "Google",
+      "country": "US",
+      "flag": "🇺🇸",
+      "input_usd": 3.0,
+      "output_usd": 15.0,
+      "cache_hit_usd": 0.15,
+      "context_k": 1000,
+      "quality": "S",
+      "speed": "Very Fast",
+      "open_source": false,
+      "featured_frontier": false,
+      "tags": [
+        "1M ctx",
+        "fast frontier"
+      ],
+      "tier_note_en": "Global standard ($3/$15; non-global $3.30/$16.50) · Cache $0.15 · Batch/Flex -50% ($1.50/$7.50)",
+      "tier_note_pt": "Padrão global ($3/$15; regional $3,30/$16,50) · Cache $0,15 · Batch/Flex -50% ($1,50/$7,50)",
+      "link": "https://ai.google.dev/pricing",
+      "verified_at": "2026-12-28"
     },
     {
       "id": "kimi-k3",
@@ -520,19 +640,22 @@
       "provider": "Moonshot AI",
       "country": "CN",
       "flag": "🇨🇳",
-      "input_usd": 3.00,
-      "output_usd": 15.00,
-      "cache_hit_usd": 0.30,
+      "input_usd": 3.0,
+      "output_usd": 15.0,
+      "cache_hit_usd": 0.3,
       "context_k": 256,
       "quality": "S",
       "speed": "Fast",
       "open_source": false,
       "featured_frontier": false,
-      "tags": ["frontier CN", "agentic"],
+      "tags": [
+        "frontier CN",
+        "agentic"
+      ],
       "tier_note_en": "Direct Moonshot API · Cached input $0.30",
       "tier_note_pt": "API direta Moonshot · Cache de entrada $0,30",
       "link": "https://platform.moonshot.ai/docs/pricing/chat",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
     },
     {
       "id": "claude-opus-5-6",
@@ -541,19 +664,22 @@
       "provider": "Anthropic",
       "country": "US",
       "flag": "🇺🇸",
-      "input_usd": 4.00,
-      "output_usd": 20.00,
-      "cache_hit_usd": 0.20,
+      "input_usd": 4.0,
+      "output_usd": 20.0,
+      "cache_hit_usd": 0.2,
       "context_k": 1000,
       "quality": "S",
       "speed": "Medium",
       "open_source": false,
       "featured_frontier": true,
-      "tags": ["Anthropic flagship", "1M ctx"],
+      "tags": [
+        "Anthropic flagship",
+        "1M ctx"
+      ],
       "tier_note_en": "Direct Anthropic API · Cache read $0.20 · Fable/Mythos 5.2 at $8/$40",
       "tier_note_pt": "API direta Anthropic · Cache $0,20 · Fable/Mythos 5.2 a $8/$40",
       "link": "https://www.anthropic.com/pricing",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
     },
     {
       "id": "gemini-4-argon",
@@ -562,19 +688,22 @@
       "provider": "Google",
       "country": "US",
       "flag": "🇺🇸",
-      "input_usd": 4.00,
-      "output_usd": 20.00,
-      "cache_hit_usd": 0.20,
+      "input_usd": 4.0,
+      "output_usd": 20.0,
+      "cache_hit_usd": 0.2,
       "context_k": 1000,
       "quality": "S",
       "speed": "Medium",
       "open_source": false,
       "featured_frontier": true,
-      "tags": ["Google flagship", "deep reasoning"],
+      "tags": [
+        "Google flagship",
+        "deep reasoning"
+      ],
       "tier_note_en": "Updated Dec 1, 2026 · Output includes thinking tokens · Cache $0.20 · Batch -50%",
       "tier_note_pt": "Atualizado 01/12/2026 · Saída inclui raciocínio · Cache $0,20 · Batch -50%",
       "link": "https://ai.google.dev/pricing",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
     },
     {
       "id": "gemini-4-carbon",
@@ -583,19 +712,46 @@
       "provider": "Google",
       "country": "US",
       "flag": "🇺🇸",
-      "input_usd": 4.00,
-      "output_usd": 20.00,
-      "cache_hit_usd": 0.20,
+      "input_usd": 4.0,
+      "output_usd": 20.0,
+      "cache_hit_usd": 0.2,
       "context_k": 1000,
       "quality": "S",
       "speed": "Fast",
       "open_source": false,
       "featured_frontier": false,
-      "tags": ["Google flagship", "coding + multimodal"],
+      "tags": [
+        "Google flagship",
+        "coding + multimodal"
+      ],
       "tier_note_en": "Direct Gemini / Vertex AI API · Cache $0.20 · Batch -50%",
       "tier_note_pt": "API direta Gemini / Vertex AI · Cache $0,20 · Batch -50%",
       "link": "https://ai.google.dev/pricing",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
+    },
+    {
+      "id": "claude-fable-5-2",
+      "canonical_sku": "claude-fable-5-2",
+      "name": "Claude Fable 5.2",
+      "provider": "Anthropic",
+      "country": "US",
+      "flag": "🇺🇸",
+      "input_usd": 8.0,
+      "output_usd": 40.0,
+      "cache_hit_usd": 0.2,
+      "context_k": 1000,
+      "quality": "S",
+      "speed": "Medium",
+      "open_source": false,
+      "featured_frontier": false,
+      "tags": [
+        "Anthropic top agent",
+        "1M ctx"
+      ],
+      "tier_note_en": "Complex agentic frontier tier ($8/$40) · Cache read $0.20 · Batch -50%",
+      "tier_note_pt": "Topo agêntico da Anthropic ($8/$40) · Cache $0,20 · Batch -50%",
+      "link": "https://www.anthropic.com/pricing",
+      "verified_at": "2026-12-28"
     },
     {
       "id": "gpt-6-3-astra",
@@ -604,19 +760,22 @@
       "provider": "OpenAI",
       "country": "US",
       "flag": "🇺🇸",
-      "input_usd": 8.00,
-      "output_usd": 40.00,
-      "cache_hit_usd": 0.40,
+      "input_usd": 8.0,
+      "output_usd": 40.0,
+      "cache_hit_usd": 0.4,
       "context_k": 1050,
       "quality": "S",
       "speed": "Medium",
       "open_source": false,
       "featured_frontier": true,
-      "tags": ["OpenAI flagship", "1.05M ctx"],
+      "tags": [
+        "OpenAI flagship",
+        "1.05M ctx"
+      ],
       "tier_note_en": "Dec 2026 flagship · Cached input $0.40 · Max output 128K · Batch -50%",
       "tier_note_pt": "Flagship Dez/2026 · Cache $0,40 · Saída até 128K · Batch -50%",
       "link": "https://openai.com/api/pricing/",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
     }
   ],
   "subscriptions": [
@@ -627,13 +786,13 @@
       "tier": "Coding & Dev",
       "country": "CN",
       "flag": "🇨🇳",
-      "price_usd_month": 3.00,
+      "price_usd_month": 3.0,
       "billing_type": "monthly_from",
       "coding_plan": true,
       "notes_en": "Starts around $3/mo (entry tier) for interactive Qwen 4-Max & coding agents; regional tiers scale up",
       "notes_pt": "A partir de ~US$ 3/mês (faixa de entrada) para uso interativo com Qwen 4-Max e agentes de código; planos escalam por região",
       "link": "https://www.alibabacloud.com/help/en/model-studio/models",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
     },
     {
       "id": "x-grok-plus",
@@ -642,13 +801,13 @@
       "tier": "Consumer",
       "country": "US",
       "flag": "🇺🇸",
-      "price_usd_month": 8.00,
+      "price_usd_month": 8.0,
       "billing_type": "monthly",
       "coding_plan": true,
       "notes_en": "$8/mo ($80/yr) · Base weekly Grok & Grok Build (ex-Cursor) pool + X checkmark",
       "notes_pt": "US$ 8/mês (US$ 80/ano) · Cota semanal base de Grok e Grok Build (antigo Cursor) + selo X",
       "link": "https://grok.com/",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
     },
     {
       "id": "github-copilot-pro",
@@ -657,13 +816,13 @@
       "tier": "Coding & Dev",
       "country": "US",
       "flag": "🇺🇸",
-      "price_usd_month": 10.00,
+      "price_usd_month": 10.0,
       "billing_type": "monthly_from",
       "coding_plan": true,
       "notes_en": "Pro $10/mo (1,500 credits) · Pro+ $39/mo (7,000 credits) · Max $100/mo (20,000 credits)",
       "notes_pt": "Pro US$ 10/mês (1.500 créditos) · Pro+ US$ 39/mês (7.000 créditos) · Max US$ 100/mês (20.000 créditos)",
       "link": "https://github.com/features/copilot/plans",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
     },
     {
       "id": "mistral-le-chat-pro",
@@ -678,7 +837,7 @@
       "notes_en": "$14.99/mo (~6x free limits, extended web search); Team $24.99/user · API billed separately",
       "notes_pt": "US$ 14,99/mês (~6x limites do gratuito, busca estendida); Team US$ 24,99/usuário · API cobrada à parte",
       "link": "https://mistral.ai/pricing",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
     },
     {
       "id": "zai-glm-coding",
@@ -687,13 +846,13 @@
       "tier": "Coding & Dev",
       "country": "CN",
       "flag": "🇨🇳",
-      "price_usd_month": 18.00,
+      "price_usd_month": 18.0,
       "billing_type": "monthly_from",
       "coding_plan": true,
       "notes_en": "Lite reference $18/mo (5h & weekly credit windows for GLM-5.4/5.3 in IDEs); Pro & Max tiers scale up",
       "notes_pt": "Referência Lite US$ 18/mês (janelas 5h/semanais para GLM-5.4/5.3 em IDEs e agentes); planos Pro e Max escalonados",
       "link": "https://docs.z.ai/",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
     },
     {
       "id": "google-ai-pro",
@@ -708,7 +867,7 @@
       "notes_en": "Gemini 4 Neon access, higher app limits, Google One cloud storage & AI Studio/Cloud credit eligibility",
       "notes_pt": "Acesso ao Gemini 4 Neon, limites ampliados, armazenamento Google One e elegibilidade a créditos de nuvem",
       "link": "https://one.google.com/about/google-ai-plans/",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
     },
     {
       "id": "chatgpt-plus",
@@ -717,13 +876,13 @@
       "tier": "Consumer",
       "country": "US",
       "flag": "🇺🇸",
-      "price_usd_month": 20.00,
+      "price_usd_month": 20.0,
       "billing_type": "monthly",
       "coding_plan": true,
       "notes_en": "Standard access to GPT-6 family, Codex, image generation & custom GPTs under standard caps",
       "notes_pt": "Acesso padrão à família GPT-6, Codex, geração de imagens e GPTs sob limites regulares",
       "link": "https://openai.com/chatgpt/pricing/",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
     },
     {
       "id": "claude-pro",
@@ -732,13 +891,13 @@
       "tier": "Consumer",
       "country": "US",
       "flag": "🇺🇸",
-      "price_usd_month": 20.00,
+      "price_usd_month": 20.0,
       "billing_type": "monthly",
       "coding_plan": true,
       "notes_en": "$20/mo (~$17/mo annual) · Opus/Sonnet 5.6, Claude Code, Claude Duet & Projects",
       "notes_pt": "US$ 20/mês (~US$ 17/mês anual) · Opus/Sonnet 5.6, Claude Code, Claude Duet e Projetos",
       "link": "https://www.anthropic.com/pricing",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
     },
     {
       "id": "perplexity-pro",
@@ -747,13 +906,13 @@
       "tier": "Consumer",
       "country": "US",
       "flag": "🇺🇸",
-      "price_usd_month": 20.00,
+      "price_usd_month": 20.0,
       "billing_type": "monthly_from",
       "coding_plan": false,
       "notes_en": "Pro $20/mo ($200/yr) · Max $200/mo ($2,000/yr) with Perplexity Computer & 10,000 monthly credits",
       "notes_pt": "Pro US$ 20/mês (US$ 200/ano) · Max US$ 200/mês (US$ 2.000/ano) com Perplexity Computer e 10.000 créditos",
       "link": "https://www.perplexity.ai/pro",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
     },
     {
       "id": "x-grok-premium",
@@ -762,13 +921,28 @@
       "tier": "Coding & Dev",
       "country": "US",
       "flag": "🇺🇸",
-      "price_usd_month": 30.00,
+      "price_usd_month": 30.0,
       "billing_type": "monthly",
       "coding_plan": true,
       "notes_en": "$30/mo ($300/yr) · 4x Plus pool, Grok Bot, Grok Build (third-party models billed at API list) & X Premium+",
       "notes_pt": "US$ 30/mês (US$ 300/ano) · 4x cota Plus, Grok Bot, Grok Build (modelos externos no preço de API) e X Premium+",
       "link": "https://grok.com/",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
+    },
+    {
+      "id": "google-ai-ultra-5x",
+      "provider": "Google",
+      "plan_name": "Google AI Ultra 5x",
+      "tier": "Power / Heavy",
+      "country": "US",
+      "flag": "🇺🇸",
+      "price_usd_month": 99.99,
+      "billing_type": "monthly",
+      "coding_plan": true,
+      "notes_en": "5x Pro limits, 20 TB Google One storage, $40/mo Gemini API credits & Gemini 4 Argon/Carbon access",
+      "notes_pt": "5x cota Pro, 20 TB Google One, US$ 40/mês em créditos API Gemini e acesso ao Gemini 4 Argon/Carbon",
+      "link": "https://one.google.com/about/google-ai-plans/",
+      "verified_at": "2026-12-28"
     },
     {
       "id": "chatgpt-pro",
@@ -777,13 +951,13 @@
       "tier": "Power / Heavy",
       "country": "US",
       "flag": "🇺🇸",
-      "price_usd_month": 100.00,
+      "price_usd_month": 100.0,
       "billing_type": "monthly_from",
       "coding_plan": true,
       "notes_en": "Pro 100 ($100/mo) · Pro 200 ($200/mo, Ultrafast mode) · Pro 500 ($500/mo) · Unified weekly ChatGPT + Codex pool",
       "notes_pt": "Pro 100 (US$ 100/mês) · Pro 200 (US$ 200/mês, modo Ultrafast) · Pro 500 (US$ 500/mês) · Cota semanal unificada ChatGPT + Codex",
       "link": "https://openai.com/chatgpt/pricing/",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
     },
     {
       "id": "claude-max",
@@ -792,13 +966,13 @@
       "tier": "Power / Heavy",
       "country": "US",
       "flag": "🇺🇸",
-      "price_usd_month": 100.00,
+      "price_usd_month": 100.0,
       "billing_type": "monthly",
       "coding_plan": true,
       "notes_en": "5x Claude Pro usage + $100/mo in Claude Platform API credits + priority traffic access",
       "notes_pt": "5x a cota do Claude Pro + US$ 100/mês em créditos na API da Anthropic + acesso prioritário",
       "link": "https://www.anthropic.com/pricing",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
     },
     {
       "id": "x-grok-super-ultra",
@@ -807,13 +981,28 @@
       "tier": "Power / Heavy",
       "country": "US",
       "flag": "🇺🇸",
-      "price_usd_month": 100.00,
+      "price_usd_month": 100.0,
       "billing_type": "monthly_from",
       "coding_plan": true,
       "notes_en": "Super $100/mo (15x Plus pool, 1080p video) · Ultra $200/mo (50x pool, earliest heavy-model access)",
       "notes_pt": "Super US$ 100/mês (15x cota Plus, vídeo 1080p) · Ultra US$ 200/mês (50x cota, acesso antecipado a modelos pesados)",
       "link": "https://grok.com/",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
+    },
+    {
+      "id": "google-ai-ultra",
+      "provider": "Google",
+      "plan_name": "Google AI Ultra 20x",
+      "tier": "Power / Heavy",
+      "country": "US",
+      "flag": "🇺🇸",
+      "price_usd_month": 199.99,
+      "billing_type": "monthly",
+      "coding_plan": true,
+      "notes_en": "20x Pro limits, 30 TB storage, $100/mo Gemini API credits, Gemini 4 Argon/Carbon & Antigravity",
+      "notes_pt": "20x cota Pro, 30 TB de nuvem, US$ 100/mês em créditos API Gemini, Gemini 4 Argon/Carbon e Antigravity",
+      "link": "https://one.google.com/about/google-ai-plans/",
+      "verified_at": "2026-12-28"
     },
     {
       "id": "claude-ultra",
@@ -822,28 +1011,13 @@
       "tier": "Power / Heavy",
       "country": "US",
       "flag": "🇺🇸",
-      "price_usd_month": 200.00,
+      "price_usd_month": 200.0,
       "billing_type": "monthly",
       "coding_plan": true,
       "notes_en": "10x Pro weekly capacity, removes strict 5h session caps for verified accounts + $200/mo API credits",
       "notes_pt": "10x cota semanal do Pro, sem bloqueio rígido de 5h para contas verificadas + US$ 200/mês em créditos de API",
       "link": "https://www.anthropic.com/pricing",
-      "verified_at": "2026-12-23"
-    },
-    {
-      "id": "google-ai-ultra",
-      "provider": "Google",
-      "plan_name": "Google AI Ultra (20x)",
-      "tier": "Power / Heavy",
-      "country": "US",
-      "flag": "🇺🇸",
-      "price_usd_month": 249.99,
-      "billing_type": "monthly",
-      "coding_plan": true,
-      "notes_en": "Top Google AI tier ($99.99–$249.99/mo by bundle): Gemini 4 Argon/Carbon, Antigravity & YouTube Premium Family",
-      "notes_pt": "Topo da linha Google AI (US$ 99,99–249,99/mês conforme pacote): Gemini 4 Argon/Carbon, Antigravity e YouTube Family",
-      "link": "https://one.google.com/about/google-ai-plans/",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
     },
     {
       "id": "deepseek-payg",
@@ -858,7 +1032,7 @@
       "notes_en": "Pure prepaid API with zero fixed monthly fee — DeepSeek Flash V4.1 ($0.15/$0.60) & V4 Pro ($0.66/$1.98) off-peak",
       "notes_pt": "Pré-pago puro sem mensalidade fixa — DeepSeek Flash V4.1 ($0,15/$0,60) e V4 Pro ($0,66/$1,98) fora de pico",
       "link": "https://api-docs.deepseek.com/quick_start/pricing/",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
     },
     {
       "id": "minimax-code-plan",
@@ -873,7 +1047,7 @@
       "notes_en": "Developer coding plans for MiniMax M4 (OpenAI/Anthropic-compatible endpoints) — verify live console price",
       "notes_pt": "Planos de código para MiniMax M4 (endpoints compatíveis OpenAI/Anthropic) — conferir valor vigente no console",
       "link": "https://www.minimax.io/platform",
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-28"
     }
   ]
 }

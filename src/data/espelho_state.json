@@ -6,8 +6,10 @@
     5008,
     5078
   ],
-  "last_sync_at": "2026-12-27T18:13:00-03:00",
+  "last_sync_at": "2026-12-28T06:15:00-03:00",
   "mirrored_wp_ids": [
+    335254,
+    335617,
     335426,
     331238,
     335006,
@@ -69,6 +71,22 @@
     328522
   ],
   "items": [
+    {
+      "wp_id": 335254,
+      "date": "2026-12-27",
+      "origin_url": "https://www.ocafezinho.com/2026-12-27/fornecedora-da-nvidia-antecipa-producao-de-chip-para-frear-a-samsung/",
+      "pt_slug": "20261227-sk-hynix-antecipa-producao-hbm4e-frear-samsung",
+      "en_slug": "20261227-nvidia-supplier-sk-hynix-accelerates-hbm4e-production-to-fend-off-samsung",
+      "heroImage": "/hero/cz-335254-fornecedora-da-nvidia-antecipa-producao-de-c.jpg"
+    },
+    {
+      "wp_id": 335617,
+      "date": "2026-12-27",
+      "origin_url": "https://www.ocafezinho.com/2026-12-27/chefe-da-nvidia-monta-comite-de-emergencia-no-lugar-de-um-sucessor/",
+      "pt_slug": "20261227-chefe-nvidia-monta-comite-emergencia-lugar-sucessor",
+      "en_slug": "20261227-nvidia-ceo-sets-up-emergency-committee-instead-of-naming-successor",
+      "heroImage": "/hero/cz-335617-chefe-da-nvidia-monta-comite-de-emergencia-n.jpg"
+    },
     {
       "wp_id": 335426,
       "date": "2026-12-27",
