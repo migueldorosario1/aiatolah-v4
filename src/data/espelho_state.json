@@ -6,8 +6,13 @@
     5008,
     5078
   ],
-  "last_sync_at": "2026-12-29T06:13:00-03:00",
+  "last_sync_at": "2026-12-29T18:14:00-03:00",
   "mirrored_wp_ids": [
+    337942,
+    337696,
+    337653,
+    337034,
+    336801,
     337100,
     336680,
     336415,
@@ -78,6 +83,46 @@
     328522
   ],
   "items": [
+    {
+      "wp_id": 337942,
+      "date": "2026-12-29",
+      "origin_url": "https://www.ocafezinho.com/2026-12-29/relator-do-marco-da-ia-e-aplaudido-por-empresarios-apos-adiamento-da-votacao/",
+      "pt_slug": "20261229-relator-marco-ia-aplaudido-empresarios-apos-adiamento-votacao",
+      "en_slug": "20261229-brazil-ai-bill-rapporteur-applauded-by-business-lobbyists-after-vote-delay",
+      "heroImage": "/hero/cz-337942-relator-do-marco-da-ia-e-aplaudido-por-empre.jpg"
+    },
+    {
+      "wp_id": 337696,
+      "date": "2026-12-29",
+      "origin_url": "https://www.ocafezinho.com/2026-12-29/chines-paralisado-cria-com-ia-cadeira-de-rodas-movida-pelo-pensamento/",
+      "pt_slug": "20261229-chines-paralisado-cria-ia-cadeira-rodas-movida-pensamento",
+      "en_slug": "20261229-paralyzed-chinese-inventor-builds-ai-mind-controlled-wheelchair",
+      "heroImage": "/hero/cz-337696-chines-paralisado-cria-com-ia-cadeira-de-rod.jpg"
+    },
+    {
+      "wp_id": 337653,
+      "date": "2026-12-29",
+      "origin_url": "https://www.ocafezinho.com/2026-12-29/empresa-chinesa-levanta-quase-us-900-milhoes-para-criar-o-cerebro-dos-robos/",
+      "pt_slug": "20261229-empresa-chinesa-levanta-900-milhoes-cerebro-robos",
+      "en_slug": "20261229-ant-group-spin-off-robbyant-raises-896-million-to-build-robot-brains",
+      "heroImage": "/hero/cz-337653-empresa-chinesa-levanta-quase-us-900-milhoes.jpg"
+    },
+    {
+      "wp_id": 337034,
+      "date": "2026-12-29",
+      "origin_url": "https://www.ocafezinho.com/2026-12-29/mistral-ai-avisou-clientes-50-dias-apos-invasao-em-assistente-de-ia/",
+      "pt_slug": "20261229-mistral-ai-avisou-clientes-50-dias-apos-invasao-assistente-ia",
+      "en_slug": "20261229-mistral-ai-notified-customers-50-days-after-vibe-ai-assistant-breach",
+      "heroImage": "/hero/cz-337034-mistral-ai-avisou-clientes-50-dias-apos-inva.jpg"
+    },
+    {
+      "wp_id": 336801,
+      "date": "2026-12-29",
+      "origin_url": "https://www.ocafezinho.com/2026-12-29/empresa-chinesa-liga-chip-de-ia-que-empilha-memoria-sobre-o-calculo/",
+      "pt_slug": "20261229-empresa-chinesa-liga-chip-ia-empilha-memoria-sobre-calculo",
+      "en_slug": "20261229-chinese-firm-powers-on-3-5d-ai-chip-stacking-dram-directly-over-logic",
+      "heroImage": "/hero/cz-336801-empresa-chinesa-liga-chip-de-ia-que-empilha.jpg"
+    },
     {
       "wp_id": 337100,
       "date": "2026-12-29",
