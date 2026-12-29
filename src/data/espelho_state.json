@@ -6,8 +6,10 @@
     5008,
     5078
   ],
-  "last_sync_at": "2026-12-28T18:14:00-03:00",
+  "last_sync_at": "2026-12-29T06:13:00-03:00",
   "mirrored_wp_ids": [
+    337100,
+    336680,
     336415,
     336382,
     336392,
@@ -76,6 +78,22 @@
     328522
   ],
   "items": [
+    {
+      "wp_id": 337100,
+      "date": "2026-12-29",
+      "origin_url": "https://www.ocafezinho.com/2026-12-29/sony-inclui-treinamento-de-ia-na-politica-do-playstation-sem-aviso-nem-opcao-de-recusa/",
+      "pt_slug": "20261229-sony-autoriza-treinar-ia-dados-playstation-avisa-tres-meses-depois",
+      "en_slug": "20261229-sony-allows-itself-to-train-ai-on-playstation-data-notifies-users-three-months-late",
+      "heroImage": "/hero/cz-337100-sony-inclui-treinamento-de-ia-na-politica-do.jpg"
+    },
+    {
+      "wp_id": 336680,
+      "date": "2026-12-28",
+      "origin_url": "https://www.ocafezinho.com/2026-12-28/ceo-da-microsoft-duvida-que-a-ia-melhore-a-vida-das-pessoas/",
+      "pt_slug": "20261228-ceo-microsoft-duvida-ia-melhore-vida-pessoas",
+      "en_slug": "20261228-microsoft-ceo-questions-whether-ai-will-truly-improve-peoples-lives",
+      "heroImage": "/hero/cz-336680-ceo-da-microsoft-duvida-que-a-ia-melhore-a-v.jpg"
+    },
     {
       "wp_id": 336415,
       "date": "2026-12-28",
