@@ -6,8 +6,14 @@
     5008,
     5078
   ],
-  "last_sync_at": "2026-12-29T18:14:00-03:00",
+  "last_sync_at": "2026-12-30T06:14:00-03:00",
   "mirrored_wp_ids": [
+    337198,
+    337715,
+    335423,
+    337440,
+    337916,
+    336933,
     337942,
     337696,
     337653,
@@ -83,6 +89,54 @@
     328522
   ],
   "items": [
+    {
+      "wp_id": 337198,
+      "date": "2026-12-30",
+      "origin_url": "https://www.ocafezinho.com/2026-12-30/forum-economico-mundial-preve-queda-de-26-nas-vagas-de-entrada-de-dados-ate-2032/",
+      "pt_slug": "20261230-forum-economico-mundial-preve-queda-26-vagas-entrada-dados-2032",
+      "en_slug": "20261230-wef-projects-26-percent-drop-data-entry-jobs-by-2032",
+      "heroImage": "/hero/cz-337198-forum-economico-mundial-preve-queda-de-26-na.jpg"
+    },
+    {
+      "wp_id": 337715,
+      "date": "2026-12-30",
+      "origin_url": "https://www.ocafezinho.com/2026-12-30/avast-acha-mais-de-600-paginas-falsas-de-reserva-de-hospedagem-em-10-idiomas/",
+      "pt_slug": "20261230-avast-acha-mais-600-paginas-falsas-reserva-hospedagem-10-idiomas",
+      "en_slug": "20261230-avast-finds-over-600-fake-lodging-booking-sites-in-10-languages",
+      "heroImage": "/hero/cz-337715-avast-acha-mais-de-600-paginas-falsas-de-res.jpg"
+    },
+    {
+      "wp_id": 335423,
+      "date": "2026-12-30",
+      "origin_url": "https://www.ocafezinho.com/2026-12-30/especial-da-cbs-60-minutes-mapeia-os-dilemas-da-inteligencia-artificial-em-2026/",
+      "pt_slug": "20261230-especial-cbs-60-minutes-mapeia-dilemas-ia-2026",
+      "en_slug": "20261230-cbs-60-minutes-special-maps-artificial-intelligence-dilemmas-2026",
+      "heroImage": "/hero/cz-335423-especial-da-cbs-60-minutes-mapeia-os-dilemas.jpg"
+    },
+    {
+      "wp_id": 337440,
+      "date": "2026-12-29",
+      "origin_url": "https://www.ocafezinho.com/2026-12-29/americanos-quase-dobram-a-rejeicao-a-centros-de-dados-da-ia/",
+      "pt_slug": "20261229-americanos-quase-dobram-rejeicao-centros-dados-ia",
+      "en_slug": "20261229-americans-nearly-double-opposition-to-ai-data-centers",
+      "heroImage": "/hero/cz-337440-americanos-quase-dobram-a-rejeicao-a-centros.jpg"
+    },
+    {
+      "wp_id": 337916,
+      "date": "2026-12-29",
+      "origin_url": "https://www.ocafezinho.com/2026-12-29/n-katherine-hayles-afirma-que-a-cognicao-nao-se-limita-aos-humanos/",
+      "pt_slug": "20261229-n-katherine-hayles-afirma-cognicao-nao-se-limita-humanos",
+      "en_slug": "20261229-n-katherine-hayles-argues-cognition-not-limited-to-humans",
+      "heroImage": "/hero/cz-337916-n-katherine-hayles-afirma-que-a-cognicao-nao.jpg"
+    },
+    {
+      "wp_id": 336933,
+      "date": "2026-12-29",
+      "origin_url": "https://www.ocafezinho.com/2026-12-29/governo-lula-divide-supercomputacao-de-ia-entre-tecnologia-dos-eua-e-parceria-com-a-china/",
+      "pt_slug": "20261229-governo-lula-divide-supercomputacao-ia-eua-parceria-china",
+      "en_slug": "20261229-lula-government-splits-ai-supercomputing-between-us-tech-and-china-partnership",
+      "heroImage": "/hero/cz-336933-governo-lula-divide-supercomputacao-de-ia-en.jpg"
+    },
     {
       "wp_id": 337942,
       "date": "2026-12-29",
