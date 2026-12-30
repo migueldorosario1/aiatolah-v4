@@ -6,8 +6,12 @@
     5008,
     5078
   ],
-  "last_sync_at": "2026-12-30T06:14:00-03:00",
+  "last_sync_at": "2026-12-30T18:13:00-03:00",
   "mirrored_wp_ids": [
+    339026,
+    338982,
+    337966,
+    336105,
     337198,
     337715,
     335423,
@@ -89,6 +93,38 @@
     328522
   ],
   "items": [
+    {
+      "wp_id": 339026,
+      "date": "2026-12-30",
+      "origin_url": "https://www.ocafezinho.com/2026-12-30/xangai-quer-vender-inteligencia-artificial-como-servico-pago-por-resultado/",
+      "pt_slug": "20261230-xangai-quer-vender-inteligencia-artificial-como-servico-pago-por-resultado",
+      "en_slug": "20261230-shanghai-plans-to-sell-ai-as-an-outcome-based-service",
+      "heroImage": "/hero/cz-339026-xangai-quer-vender-inteligencia-artificial-c.jpg"
+    },
+    {
+      "wp_id": 338982,
+      "date": "2026-12-30",
+      "origin_url": "https://www.ocafezinho.com/2026-12-30/huawei-aposta-tudo-nos-centros-de-inteligencia-artificial-para-2027/",
+      "pt_slug": "20261230-huawei-aposta-tudo-nos-centros-de-inteligencia-artificial-para-2027",
+      "en_slug": "20261230-huawei-goes-all-in-on-ai-computing-factories-for-2027",
+      "heroImage": "/hero/cz-338982-huawei-aposta-tudo-nos-centros-de-inteligenc.jpg"
+    },
+    {
+      "wp_id": 337966,
+      "date": "2026-12-30",
+      "origin_url": "https://www.ocafezinho.com/2026-12-30/china-alerta-empresas-sobre-ataques-com-ia-que-desviam-dinheiro-de-contas/",
+      "pt_slug": "20261230-china-alerta-empresas-sobre-ataques-com-ia-que-desviam-dinheiro-de-contas",
+      "en_slug": "20261230-china-warns-companies-over-ai-driven-attacks-draining-corporate-accounts",
+      "heroImage": "/hero/cz-337966-china-alerta-empresas-sobre-ataques-com-ia-q.jpg"
+    },
+    {
+      "wp_id": 336105,
+      "date": "2026-12-30",
+      "origin_url": "https://www.ocafezinho.com/2026-12-30/google-trava-gemini-carbon-e-neon-contra-quebra-de-criptografia/",
+      "pt_slug": "20261230-google-bloqueia-no-gemini-pedidos-para-quebrar-criptografia",
+      "en_slug": "20261230-google-blocks-requests-to-break-encryption-in-gemini-models",
+      "heroImage": "/hero/cz-336105-google-trava-gemini-carbon-e-neon-contra-que.jpg"
+    },
     {
       "wp_id": 337198,
       "date": "2026-12-30",
