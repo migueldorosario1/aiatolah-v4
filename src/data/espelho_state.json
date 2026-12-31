@@ -6,8 +6,11 @@
     5008,
     5078
   ],
-  "last_sync_at": "2026-12-30T18:13:00-03:00",
+  "last_sync_at": "2026-12-31T06:13:00-03:00",
   "mirrored_wp_ids": [
+    339073,
+    338488,
+    339096,
     339026,
     338982,
     337966,
@@ -90,9 +93,34 @@
     328952
   ],
   "skipped_no_image_wp_ids": [
-    328522
+    328522,
+    335424
   ],
   "items": [
+    {
+      "wp_id": 339073,
+      "date": "2026-12-31",
+      "origin_url": "https://www.ocafezinho.com/2026-12-31/samsung-testa-selo-que-revela-adulteracao-de-fotos-e-audios-no-galaxy/",
+      "pt_slug": "20261231-samsung-testa-selo-revela-adulteracao-fotos-audios-galaxy",
+      "en_slug": "20261231-samsung-tests-c2pa-seal-detecting-photo-audio-tampering-galaxy",
+      "heroImage": "/hero/cz-339073-samsung-testa-selo-que-revela-adulteracao-de.jpg"
+    },
+    {
+      "wp_id": 338488,
+      "date": "2026-12-31",
+      "origin_url": "https://www.ocafezinho.com/2026-12-31/fabricantes-chinesas-ocupam-o-espaco-dos-gigantes-em-brinquedos-com-ia/",
+      "pt_slug": "20261231-fabricantes-chinesas-ocupam-espaco-gigantes-brinquedos-com-ia",
+      "en_slug": "20261231-chinese-makers-fill-gap-left-by-toy-giants-in-ai-toys",
+      "heroImage": "/hero/cz-338488-fabricantes-chinesas-ocupam-o-espaco-dos-gig.jpg"
+    },
+    {
+      "wp_id": 339096,
+      "date": "2026-12-30",
+      "origin_url": "https://www.ocafezinho.com/2026-12-30/emad-mostaque-preve-que-governos-vao-nacionalizar-robos-e-gpus-contra-o-desempre/",
+      "pt_slug": "20261230-ex-chefe-stability-ai-governos-podem-estatizar-robos-chips-contra-desemprego",
+      "en_slug": "20261230-former-stability-ai-ceo-says-governments-may-nationalize-robots-gpus-over-jobs",
+      "heroImage": "/hero/cz-339096-emad-mostaque-preve-que-governos-vao-naciona.jpg"
+    },
     {
       "wp_id": 339026,
       "date": "2026-12-30",
