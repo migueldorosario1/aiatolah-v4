@@ -6,8 +6,12 @@
     5008,
     5078
   ],
-  "last_sync_at": "2026-12-31T06:13:00-03:00",
+  "last_sync_at": "2026-12-31T18:13:00-03:00",
   "mirrored_wp_ids": [
+    339593,
+    340900,
+    339603,
+    340345,
     339073,
     338488,
     339096,
@@ -97,6 +101,38 @@
     335424
   ],
   "items": [
+    {
+      "wp_id": 339593,
+      "date": "2026-12-31",
+      "origin_url": "https://www.ocafezinho.com/2026-12-31/meta-fecha-2026-com-ia-na-vitrine-cortes-e-derrotas-na-justica/",
+      "pt_slug": "20261231-meta-fecha-2026-ia-vitrine-cortes-derrotas-justica",
+      "en_slug": "20261231-meta-closes-2026-with-ai-showcase-layoffs-and-courtroom-defeats",
+      "heroImage": "/hero/cz-339593-meta-fecha-2026-com-ia-na-vitrine-cortes-e-d.jpg"
+    },
+    {
+      "wp_id": 340900,
+      "date": "2026-12-31",
+      "origin_url": "https://www.ocafezinho.com/2026-12-31/xi-destaca-inteligencia-artificial-e-transicao-verde-na-mensagem-de-ano-novo/",
+      "pt_slug": "20261231-xi-destaca-inteligencia-artificial-transicao-verde-mensagem-ano-novo",
+      "en_slug": "20261231-xi-highlights-ai-and-green-transition-in-2027-new-year-address",
+      "heroImage": "/hero/cz-340900-xi-destaca-inteligencia-artificial-e-transic.jpg"
+    },
+    {
+      "wp_id": 339603,
+      "date": "2026-12-31",
+      "origin_url": "https://www.ocafezinho.com/2026-12-31/fervo-fecha-2026-com-us-12-bilhoes-em-pedidos-de-energia-geotermica/",
+      "pt_slug": "20261231-fervo-fecha-2026-us-12-bilhoes-pedidos-energia-geotermica",
+      "en_slug": "20261231-fervo-closes-2026-with-12-billion-in-geothermal-power-orders",
+      "heroImage": "/hero/cz-339603-fervo-fecha-2026-com-us-12-bilhoes-em-pedido.jpg"
+    },
+    {
+      "wp_id": 340345,
+      "date": "2026-12-31",
+      "origin_url": "https://www.ocafezinho.com/2026-12-31/chips-chineses-devem-dominar-o-proprio-mercado-ja-em-2027/",
+      "pt_slug": "20261231-chips-chineses-ia-devem-dominar-mercado-local-2027",
+      "en_slug": "20261231-chinese-ai-chips-poised-to-dominate-domestic-market-in-2027",
+      "heroImage": "/hero/cz-340345-chips-chineses-devem-dominar-o-proprio-merca.jpg"
+    },
     {
       "wp_id": 339073,
       "date": "2026-12-31",
