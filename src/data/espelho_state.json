@@ -6,8 +6,14 @@
     5008,
     5078
   ],
-  "last_sync_at": "2027-01-01T06:13:00-03:00",
+  "last_sync_at": "2027-01-01T18:14:00-03:00",
   "mirrored_wp_ids": [
+    341184,
+    340449,
+    341439,
+    340744,
+    341461,
+    340397,
     339097,
     339709,
     340893,
@@ -106,6 +112,54 @@
     335424
   ],
   "items": [
+    {
+      "wp_id": 341184,
+      "date": "2027-01-01",
+      "origin_url": "https://www.ocafezinho.com/2027-01-01/alibaba-lanca-a-voz-de-ia-qwen-audio-4-com-parte-do-treino-em-chips-proprios/",
+      "pt_slug": "20270101-alibaba-lanca-voz-ia-qwen-audio-4-chips-proprios",
+      "en_slug": "20270101-alibaba-launches-qwen-audio-4-voice-ai-partly-trained-on-in-house-chips",
+      "heroImage": "/hero/cz-341184-alibaba-lanca-a-voz-de-ia-qwen-audio-4-com-p.jpg"
+    },
+    {
+      "wp_id": 340449,
+      "date": "2027-01-01",
+      "origin_url": "https://www.ocafezinho.com/2027-01-01/cerco-dos-eua-a-china-acelera-troca-da-nvidia-por-chips-chineses/",
+      "pt_slug": "20270101-cerco-eua-china-acelera-troca-nvidia-chips-chineses",
+      "en_slug": "20270101-us-chip-curbs-accelerate-china-shift-from-nvidia-to-domestic-chips",
+      "heroImage": "/hero/cz-340449-cerco-dos-eua-a-china-acelera-troca-da-nvidi.jpg"
+    },
+    {
+      "wp_id": 341439,
+      "date": "2027-01-01",
+      "origin_url": "https://www.ocafezinho.com/2027-01-01/aplicativo-chines-abre-sua-inteligencia-artificial-a-desenvolvedores/",
+      "pt_slug": "20270101-aplicativo-chines-rednote-abre-ia-desenvolvedores",
+      "en_slug": "20270101-chinese-app-rednote-opens-its-ai-models-to-developers",
+      "heroImage": "/hero/cz-341439-aplicativo-chines-abre-sua-inteligencia-arti.jpg"
+    },
+    {
+      "wp_id": 340744,
+      "date": "2027-01-01",
+      "origin_url": "https://www.ocafezinho.com/2027-01-01/financiamento-de-robos-na-china-cai-57-em-outubro-e-novembro/",
+      "pt_slug": "20270101-financiamento-robos-china-cai-57-outubro-novembro",
+      "en_slug": "20270101-china-robotics-funding-drops-57-percent-in-october-and-november",
+      "heroImage": "/hero/cz-340744-financiamento-de-robos-na-china-cai-57-em-ou.jpg"
+    },
+    {
+      "wp_id": 341461,
+      "date": "2027-01-01",
+      "origin_url": "https://www.ocafezinho.com/2027-01-01/gigantes-chinesas-devem-superar-as-americanas-no-ritmo-de-investimento-em-ia/",
+      "pt_slug": "20270101-gigantes-chinesas-devem-superar-americanas-ritmo-investimento-ia",
+      "en_slug": "20270101-chinese-tech-giants-poised-to-outpace-us-rivals-in-ai-spending-growth",
+      "heroImage": "/hero/cz-341461-gigantes-chinesas-devem-superar-as-americana.jpg"
+    },
+    {
+      "wp_id": 340397,
+      "date": "2027-01-01",
+      "origin_url": "https://www.ocafezinho.com/2027-01-01/fas-chineses-refazem-o-novo-vingadores-com-inteligencia-artificial/",
+      "pt_slug": "20270101-fas-chineses-refazem-novo-vingadores-inteligencia-artificial",
+      "en_slug": "20270101-chinese-fans-remake-avengers-doomsday-using-artificial-intelligence",
+      "heroImage": "/hero/cz-340397-fas-chineses-refazem-o-novo-vingadores-com-i.jpg"
+    },
     {
       "wp_id": 339097,
       "date": "2027-01-01",
