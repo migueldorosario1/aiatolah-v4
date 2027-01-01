@@ -6,8 +6,13 @@
     5008,
     5078
   ],
-  "last_sync_at": "2026-12-31T18:13:00-03:00",
+  "last_sync_at": "2027-01-01T06:13:00-03:00",
   "mirrored_wp_ids": [
+    339097,
+    339709,
+    340893,
+    340620,
+    340955,
     339593,
     340900,
     339603,
@@ -101,6 +106,46 @@
     335424
   ],
   "items": [
+    {
+      "wp_id": 339097,
+      "date": "2027-01-01",
+      "origin_url": "https://www.ocafezinho.com/2027-01-01/horizon-robotics-passa-a-nvidia-em-chips-de-direcao-assistida-avancada-na-china/",
+      "pt_slug": "20270101-horizon-robotics-passa-nvidia-chips-direcao-assistida-china",
+      "en_slug": "20270101-horizon-robotics-overtakes-nvidia-in-china-adas-chips",
+      "heroImage": "/hero/cz-339097-horizon-robotics-passa-a-nvidia-em-chips-de.jpg"
+    },
+    {
+      "wp_id": 339709,
+      "date": "2027-01-01",
+      "origin_url": "https://www.ocafezinho.com/2027-01-01/agentes-de-ia-acham-falha-de-26-anos-que-da-acesso-de-administrador-a-maquinas-linux/",
+      "pt_slug": "20270101-agentes-ia-acham-falha-26-anos-acesso-root-linux",
+      "en_slug": "20270101-ai-agents-find-26-year-old-glibc-flaw-granting-linux-root-access",
+      "heroImage": "/hero/cz-339709-agentes-de-ia-acham-falha-de-26-anos-que-da.jpg"
+    },
+    {
+      "wp_id": 340893,
+      "date": "2027-01-01",
+      "origin_url": "https://www.ocafezinho.com/2027-01-01/po-shen-loh-ve-tsunami-de-empregos-com-ia-e-alerta-para-colapso-de-empresas/",
+      "pt_slug": "20270101-po-shen-loh-tsunami-empregos-ia-alerta-colapso-empresas",
+      "en_slug": "20270101-po-shen-loh-sees-ai-jobs-tsunami-warns-fully-automated-firms-will-collapse",
+      "heroImage": "/hero/cz-340893-po-shen-loh-ve-tsunami-de-empregos-com-ia-e.jpg"
+    },
+    {
+      "wp_id": 340620,
+      "date": "2026-12-31",
+      "origin_url": "https://www.ocafezinho.com/2026-12-31/joao-campos-vai-comandar-o-ministerio-que-foi-do-pai-eduardo-campos/",
+      "pt_slug": "20261231-lula-escolhe-joao-campos-ministerio-ciencia-tecnologia",
+      "en_slug": "20261231-lula-picks-joao-campos-to-lead-brazil-science-and-technology-ministry",
+      "heroImage": "/hero/cz-340620-joao-campos-vai-comandar-o-ministerio-que-fo.jpg"
+    },
+    {
+      "wp_id": 340955,
+      "date": "2026-12-31",
+      "origin_url": "https://www.ocafezinho.com/2026-12-31/alphabet-avisa-investidores-sobre-roubo-de-codigo-do-gemini-no-natal/",
+      "pt_slug": "20261231-alphabet-avisa-investidores-roubo-codigo-gemini-natal",
+      "en_slug": "20261231-alphabet-warns-investors-over-christmas-theft-of-gemini-code",
+      "heroImage": "/hero/cz-340955-alphabet-avisa-investidores-sobre-roubo-de-c.jpg"
+    },
     {
       "wp_id": 339593,
       "date": "2026-12-31",
