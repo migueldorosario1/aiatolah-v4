@@ -6,8 +6,14 @@
     5008,
     5078
   ],
-  "last_sync_at": "2027-01-01T18:14:00-03:00",
+  "last_sync_at": "2027-01-02T06:14:00-03:00",
   "mirrored_wp_ids": [
+    342062,
+    341289,
+    339715,
+    340591,
+    341604,
+    341272,
     341184,
     340449,
     341439,
@@ -112,6 +118,54 @@
     335424
   ],
   "items": [
+    {
+      "wp_id": 342062,
+      "date": "2027-01-02",
+      "origin_url": "https://www.ocafezinho.com/2027-01-02/invasao-a-nuvem-da-plaud-pode-ter-exposto-conversas-de-quem-nem-e-cliente/",
+      "pt_slug": "20270102-invasao-nuvem-plaud-pode-ter-exposto-conversas-nao-clientes",
+      "en_slug": "20270102-plaud-cloud-breach-may-have-exposed-conversations-of-non-customers",
+      "heroImage": "/hero/cz-342062-invasao-a-nuvem-da-plaud-pode-ter-exposto-co.jpg"
+    },
+    {
+      "wp_id": 341289,
+      "date": "2027-01-02",
+      "origin_url": "https://www.ocafezinho.com/2027-01-02/detran-baiano-autoriza-prova-da-cnh-monitorada-por-ia-em-autoescolas/",
+      "pt_slug": "20270102-detran-baiano-autoriza-prova-cnh-monitorada-por-ia-autoescolas",
+      "en_slug": "20270102-bahia-dmv-authorizes-ai-proctored-driver-license-exams-at-driving-schools",
+      "heroImage": "/hero/cz-341289-detran-baiano-autoriza-prova-da-cnh-monitora.jpg"
+    },
+    {
+      "wp_id": 339715,
+      "date": "2027-01-02",
+      "origin_url": "https://www.ocafezinho.com/2027-01-02/bloqueio-dos-eua-empurra-a-ia-chinesa-para-os-chips-da-huawei/",
+      "pt_slug": "20270102-bloqueio-eua-empurra-ia-chinesa-chips-huawei",
+      "en_slug": "20270102-us-blockade-pushes-chinese-ai-labs-toward-huawei-chips",
+      "heroImage": "/hero/cz-339715-bloqueio-dos-eua-empurra-a-ia-chinesa-para-o.jpg"
+    },
+    {
+      "wp_id": 340591,
+      "date": "2027-01-02",
+      "origin_url": "https://www.ocafezinho.com/2027-01-02/corrida-mundial-por-ia-sustenta-crescimento-chines-com-consumo-fraco/",
+      "pt_slug": "20270102-corrida-mundial-ia-sustenta-crescimento-chines-consumo-fraco",
+      "en_slug": "20270102-global-ai-race-buoys-china-growth-despite-weak-consumption",
+      "heroImage": "/hero/cz-340591-corrida-mundial-por-ia-sustenta-crescimento.jpg"
+    },
+    {
+      "wp_id": 341604,
+      "date": "2027-01-01",
+      "origin_url": "https://www.ocafezinho.com/2027-01-01/bruce-schneier-diz-que-a-ia-nao-e-o-maior-risco-e-sim-humanos-superempoderados/",
+      "pt_slug": "20270101-bruce-schneier-ia-nao-e-maior-risco-humanos-superempoderados",
+      "en_slug": "20270101-bruce-schneier-says-super-empowered-humans-not-ai-are-the-biggest-risk",
+      "heroImage": "/hero/cz-341604-bruce-schneier-diz-que-a-ia-nao-e-o-maior-ri.jpg"
+    },
+    {
+      "wp_id": 341272,
+      "date": "2027-01-01",
+      "origin_url": "https://www.ocafezinho.com/2027-01-01/seis-matematicas-programaram-o-eniac-e-saiam-da-sala-nas-fotos-oficiais/",
+      "pt_slug": "20270101-seis-matematicas-programaram-eniac-fios-solda-antes-linguagens",
+      "en_slug": "20270101-six-women-mathematicians-programmed-eniac-with-wires-and-solder",
+      "heroImage": "/hero/cz-341272-seis-matematicas-programaram-o-eniac-e-saiam.jpg"
+    },
     {
       "wp_id": 341184,
       "date": "2027-01-01",
